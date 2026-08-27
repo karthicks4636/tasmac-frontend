@@ -1,0 +1,78 @@
+
+
+@font-face {
+  font-family: "remixicon";
+  src: url("../public/assets/iconfonts/RemixIcons/fonts/remixicon.eot");
+  /* IE9*/
+  src: url("../public/assets/iconfonts/RemixIcons/fonts/remixicon.eot") format("embedded-opentype"),
+    /* IE6-IE8 */
+    url("../public/assets/iconfonts/RemixIcons/fonts/remixicon.woff2") format("woff2"),
+    url("../public/assets/iconfonts/RemixIcons/fonts/remixicon.woff") format("woff"),
+    url("../public/assets/iconfonts/RemixIcons/fonts/remixicon.ttf") format("truetype"),
+    /* chrome, firefox, opera, Safari, Android, iOS 4.2+*/
+    url("../public/assets/iconfonts/RemixIcons/fonts/remixicon.svg") format("svg");
+  /* iOS 4.1- */
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "tabler-icons";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../public/assets/iconfonts/tabler-icons/webfont/fonts/tabler-icons.eot");
+  src: url("../public/assets/iconfonts/tabler-icons/webfont/fonts/tabler-icons.eot") format("embedded-opentype"),
+    url("../public/assets/iconfonts/tabler-icons/webfont/fonts/tabler-icons.woff2") format("woff2"),
+    url("../public/assets/iconfonts/tabler-icons/webfont/fonts/tabler-icons.woff?") format("woff"),
+    url("../public/assets/iconfonts/tabler-icons/webfont/fonts/tabler-icons.ttf") format("truetype");
+}
+
+html {
+  zoom: 0.83; // Set the zoom level to 80%
+  // zoom: 1; 
+}
+
+@import "../public/assets/iconfonts/RemixIcons/fonts/remixicon.css";
+@import "../public/assets/iconfonts/tabler-icons/webfont/tabler-icons.css";
+
+@import "swiper/css"; //swiper css
+@import "swiper/css/free-mode"; //swiper free mode
+@import "swiper/css/navigation"; //Swiper navigation
+@import "swiper/css/thumbs"; // swiper thumbs
+@import "swiper/css/pagination"; // swiper pagination
+@import "swiper/css/scrollbar"; // swiper scrollbar
+@import "swiper/css/effect-cube"; // swiper effect-cube
+@import "swiper/css/effect-cards"; // swiper effect-cards
+@import "swiper/css/zoom"; //Swipper Zoom css
+@import "swiper/css/effect-fade"; // swiper effect-fade
+@import "swiper/css/effect-flip"; //  effective flip css
+@import "swiper/css/free-mode"; //free mode css
+@import "react-datepicker/dist/react-datepicker.css"; //react-datepicker
+@import "react-calendar/dist/Calendar.css"; //  react Calendar
+@import "react-dropzone-uploader/dist/styles.css"; //react dropzone uploader
+@import "filepond/dist/filepond.min.css"; //file pond css
+@import "filepond-plugin-image-preview/dist/filepond-plugin-image-preview.css"; //dependencies plugin css for react file pond package
+@import "react-quill/dist/quill.snow.css";
+@import "suneditor/dist/css/suneditor.min.css";
+
+@import "rc-slider/assets/index.css";
+
+@import "react-checkbox-tree/lib/react-checkbox-tree.css";
+@import "react-tabulator/lib/styles.css"; // required styles
+@import "react-tabulator/lib/css/tabulator.min.css"; // theme
+@import "react-range-slider-input/dist/style.css"; //rangeSliderinput
+
+@import "react-tabulator/lib/styles.css"; // default theme
+@import "react-tabulator/css/bootstrap/tabulator_bootstrap.min.css"; // use Theme(s)
+@import "react-tabulator/lib/css/bootstrap/tabulator_bootstrap.min.css";
+
+//
+@import 'react-quill/dist/quill.snow.css'; // Import Quill styles
+
+@import "../public/assets/css/style.css";
+
+// .bg-opacity-50 {
+//   @apply z-[50];
+// }
+
+
+

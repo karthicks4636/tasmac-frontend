@@ -1,0 +1,56 @@
+// shared\fetch-apis\fetch-dynamic-api\fetchDynamicData.js
+import axios from "axios";
+
+// Fetch the API configuration dynamically from a file or database
+import apiConfig from "@/shared/fetch-apis/fetch-dynamic-api/dynamicRoute.json";
+
+const fetchDynamicData = async (apiId, params) => {
+  try {
+    const apiConfigData = apiConfig.find(api => api.apiId === apiId);
+
+    if (!apiConfigData) {
+      throw new Error(`API with ID ${apiId} not found in the configuration.`);
+    }
+
+    const { endPoint, method, isTokenRequired } = apiConfigData;
+    // const apiUrl = process.env.API_URL;
+
+    const headers = {
+      "Content-Type": "application/json",
+    };
+
+    // Add Authorization header if token is required
+    if (isTokenRequired) {
+      const token = localStorage.getItem("token");
+      if (!token) throw new Error("Authorization token not found.");
+      headers.Authorization = `Bearer ${token}`;
+    }
+
+    // Prepare request body
+    const requestBody = {};
+    if (apiConfigData.params && apiConfigData.params.length > 0) {
+      apiConfigData.params.forEach(param => {
+        if (param.isRequired && (params[param.name] === undefined || params[param.name] === null)) {
+          throw new Error(`Missing required parameter: ${param.name}`);
+        }
+        requestBody[param.name] = params[param.name] !== undefined ? params[param.name] : null;
+      });
+    }
+
+    // Make the API call dynamically
+    const response = await axios({
+      url: `${process.env.API_URL}${endPoint}`,
+      method: method.toLowerCase(),
+      headers,
+      data: method.toLowerCase() === "post" ? requestBody : null,
+    });
+
+    return response.data;
+  } catch (error) {
+    console.error("Error fetching data:", error);
+    return error;
+    // throw error;
+  }
+};
+
+export default fetchDynamicData;

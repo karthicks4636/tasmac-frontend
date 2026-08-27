@@ -1,0 +1,5753 @@
+[
+  {
+    "apiId": 130,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/daily_closing_reports_reg_dis_shop",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo410",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 130,
+        "paramId": 286,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 130,
+        "paramId": 287,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 130,
+        "paramId": 288,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 130,
+        "paramId": 289,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 129,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/daily_sales_reports_reg_dis_shop",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo409",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 129,
+        "paramId": 281,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 129,
+        "paramId": 282,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 129,
+        "paramId": 283,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 129,
+        "paramId": 284,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 129,
+        "paramId": 285,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 2,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_common_menu_mapping_getParentIDsTitles",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_common_menu_mapping_getParentIDsTitles",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "node_id",
+        "type": "number",
+        "apiId": 2,
+        "paramId": 18,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 3,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_common_sp_insertSPDefinitions",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_common_sp_insertSPDefinitions",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 4,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_cpe_sp_GetCpeDailyStockReport",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_cpe_sp_GetCpeDailyStockReport",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 5,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_cpe_sp_GetListOfCpeMainLabelReport",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_cpe_sp_GetListOfCpeMainLabelReport",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 6,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_cpe_sp_GetProfitMarginForReport_get",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_cpe_sp_GetProfitMarginForReport_get",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 68,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/dashboard_crud_insert_1",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "dashboard_crud_insert_1",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_apiId",
+        "type": "number",
+        "apiId": 68,
+        "paramId": 78,
+        "isRequired": 1
+      },
+      {
+        "name": "p_appName",
+        "type": "string",
+        "apiId": 68,
+        "paramId": 79,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endPoint",
+        "type": "string",
+        "apiId": 68,
+        "paramId": 80,
+        "isRequired": 1
+      },
+      {
+        "name": "p_method",
+        "type": "string",
+        "apiId": 68,
+        "paramId": 81,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isDbconnect",
+        "type": "boolean",
+        "apiId": 68,
+        "paramId": 82,
+        "isRequired": 1
+      },
+      {
+        "name": "p_query",
+        "type": "string",
+        "apiId": 68,
+        "paramId": 83,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isTokenRequired",
+        "type": "boolean",
+        "apiId": 68,
+        "paramId": 84,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isDynamic",
+        "type": "boolean",
+        "apiId": 68,
+        "paramId": 85,
+        "isRequired": 1
+      },
+      {
+        "name": "p_directResponse",
+        "type": "string",
+        "apiId": 68,
+        "paramId": 86,
+        "isRequired": 1
+      },
+      {
+        "name": "p_rateLimitPerMinutes",
+        "type": "number",
+        "apiId": 68,
+        "paramId": 87,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isActive",
+        "type": "boolean",
+        "apiId": 68,
+        "paramId": 88,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 69,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/dashboard_crud_insert_2",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "dashboard_crud_insert_2",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_apiId",
+        "type": "number",
+        "apiId": 69,
+        "paramId": 89,
+        "isRequired": 1
+      },
+      {
+        "name": "p_name",
+        "type": "string",
+        "apiId": 69,
+        "paramId": 90,
+        "isRequired": 1
+      },
+      {
+        "name": "p_type",
+        "type": "string",
+        "apiId": 69,
+        "paramId": 91,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isRequired",
+        "type": "number",
+        "apiId": 69,
+        "paramId": 92,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 70,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/dashboard_crud_update_1",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "dashboard_crud_update_1",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_apiId",
+        "type": "number",
+        "apiId": 70,
+        "paramId": 93,
+        "isRequired": 1
+      },
+      {
+        "name": "p_appName",
+        "type": "string",
+        "apiId": 70,
+        "paramId": 94,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endPoint",
+        "type": "string",
+        "apiId": 70,
+        "paramId": 95,
+        "isRequired": 1
+      },
+      {
+        "name": "p_method",
+        "type": "string",
+        "apiId": 70,
+        "paramId": 96,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isDbconnect",
+        "type": "boolean",
+        "apiId": 70,
+        "paramId": 97,
+        "isRequired": 1
+      },
+      {
+        "name": "p_query",
+        "type": "string",
+        "apiId": 70,
+        "paramId": 98,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isTokenRequired",
+        "type": "boolean",
+        "apiId": 70,
+        "paramId": 99,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isDynamic",
+        "type": "boolean",
+        "apiId": 70,
+        "paramId": 100,
+        "isRequired": 1
+      },
+      {
+        "name": "p_directResponse",
+        "type": "string",
+        "apiId": 70,
+        "paramId": 101,
+        "isRequired": 1
+      },
+      {
+        "name": "p_rateLimitPerMinutes",
+        "type": "number",
+        "apiId": 70,
+        "paramId": 102,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isActive",
+        "type": "boolean",
+        "apiId": 70,
+        "paramId": 103,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 71,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/dashboard_crud_update_2",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "dashboard_crud_update_2",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_paramId",
+        "type": "number",
+        "apiId": 71,
+        "paramId": 104,
+        "isRequired": 1
+      },
+      {
+        "name": "p_apiId",
+        "type": "number",
+        "apiId": 71,
+        "paramId": 105,
+        "isRequired": 1
+      },
+      {
+        "name": "p_name",
+        "type": "string",
+        "apiId": 71,
+        "paramId": 106,
+        "isRequired": 1
+      },
+      {
+        "name": "p_type",
+        "type": "string",
+        "apiId": 71,
+        "paramId": 107,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isRequired",
+        "type": "number",
+        "apiId": 71,
+        "paramId": 108,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 7,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_get_available_reports",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_available_reports",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 7,
+        "paramId": 19,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 121,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_get_depot",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_depot",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 121,
+        "paramId": 236,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 8,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_get_district",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_district",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 8,
+        "paramId": 20,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 122,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/dashboard_get_IndentCreation",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "dashboard_sp_reportNo400",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 122,
+        "paramId": 257,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 122,
+        "paramId": 258,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 122,
+        "paramId": 259,
+        "isRequired": 1
+      },
+      {
+        "name": "p_fromDate",
+        "type": "date",
+        "apiId": 122,
+        "paramId": 260,
+        "isRequired": 1
+      },
+      {
+        "name": "p_toDate",
+        "type": "date",
+        "apiId": 122,
+        "paramId": 261,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 131,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_get_product",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_product",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_productId",
+        "type": "number",
+        "apiId": 131,
+        "paramId": 290,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 9,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_get_region",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_region",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 10,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_get_reports_list_for_dashboard",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_reports_list_for_dashboard",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dashboardId",
+        "type": "number",
+        "apiId": 10,
+        "paramId": 21,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 11,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_get_rvshop",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_rvshop",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 11,
+        "paramId": 22,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 12,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_get_supplier",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_supplier",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 13,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_get_user_data",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_user_data",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_userId",
+        "type": "number",
+        "apiId": 13,
+        "paramId": 23,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 14,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_insert_charts_menu_items",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_insert_charts_menu_items",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 15,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_insert_reports",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_insert_reports",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 16,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_json_cpe_sp_GetBarCodeReport",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_json_cpe_sp_GetBarCodeReport",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 17,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_json_cpe_sp_GetListOfCpeIndentRequestReport",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_json_cpe_sp_GetListOfCpeIndentRequestReport",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 18,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_landing_fetchMenusAndParentIDs",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_landing_fetchMenusAndParentIDs",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "inputParentId",
+        "type": "number",
+        "apiId": 18,
+        "paramId": 24,
+        "isRequired": 1
+      },
+      {
+        "name": "inputRoleId",
+        "type": "number",
+        "apiId": 18,
+        "paramId": 25,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 19,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_landing_page_link_update",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_landing_page_link_update",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 20,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_scm_getUserDetails",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_scm_getUserDetails",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_username",
+        "type": "string",
+        "apiId": 20,
+        "paramId": 26,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 21,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_createStoredProceduresFromNames",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_createStoredProceduresFromNames",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 22,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_delete_Record",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_delete_Record",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "tableName",
+        "type": "string",
+        "apiId": 22,
+        "paramId": 27,
+        "isRequired": 1
+      },
+      {
+        "name": "primaryKeyValue",
+        "type": "number",
+        "apiId": 22,
+        "paramId": 28,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 23,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_execute_and_log_sp",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_execute_and_log_sp",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "spName",
+        "type": "string",
+        "apiId": 23,
+        "paramId": 29,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 27,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_get_dashboard_title_details",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_get_dashboard_title_details",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "reportIdParam",
+        "type": "number",
+        "apiId": 27,
+        "paramId": 32,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 28,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_get_dashboard_widgets",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_get_dashboard_widgets",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "reportIdParam",
+        "type": "number",
+        "apiId": 28,
+        "paramId": 33,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 24,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_getDashboardMenuItemsByRole",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_getDashboardMenuItemsByRole",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_roleId",
+        "type": "number",
+        "apiId": 24,
+        "paramId": 30,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 25,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_getGlobalSearchByRole",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_getGlobalSearchByRole",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_roleId",
+        "type": "number",
+        "apiId": 25,
+        "paramId": 31,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 26,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_getJsonData",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_getJsonData",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 29,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_insertTableSchemaDetails",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_insertTableSchemaDetails",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "db_name",
+        "type": "string",
+        "apiId": 29,
+        "paramId": 34,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 30,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_landing_page",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_landing_page",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "roleId",
+        "type": "string",
+        "apiId": 30,
+        "paramId": 35,
+        "isRequired": 1
+      },
+      {
+        "name": "isDashboard",
+        "type": "number",
+        "apiId": 30,
+        "paramId": 36,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 31,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_master_report_data",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_master_report_data",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "json_data",
+        "type": "string",
+        "apiId": 31,
+        "paramId": 37,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 32,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_menu_management",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_menu_management",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 33,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_reportNo142",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_reportNo142",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 34,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_selectMasterRecords",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_selectMasterRecords",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "tableName",
+        "type": "string",
+        "apiId": 34,
+        "paramId": 38,
+        "isRequired": 1
+      },
+      {
+        "name": "primaryKeyValue",
+        "type": "number",
+        "apiId": 34,
+        "paramId": 39,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 36,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_update_master_record",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_update_master_record",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "tableName",
+        "type": "string",
+        "apiId": 36,
+        "paramId": 40,
+        "isRequired": 1
+      },
+      {
+        "name": "jsonData",
+        "type": "string",
+        "apiId": 36,
+        "paramId": 41,
+        "isRequired": 1
+      },
+      {
+        "name": "primaryKeyColumnValue",
+        "type": "string",
+        "apiId": 36,
+        "paramId": 42,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 35,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_updateDashboardMenuItemsWithRandomRoles",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_updateDashboardMenuItemsWithRandomRoles",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 37,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_common_user_get_password",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_common_user_get_password",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_username",
+        "type": "string",
+        "apiId": 37,
+        "paramId": 43,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 38,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_district_list",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_district_list",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_stateId",
+        "type": "number",
+        "apiId": 38,
+        "paramId": 44,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 39,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_enarsCombinedChart1",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_enarsCombinedChart1",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_SupplierName",
+        "type": "string",
+        "apiId": 39,
+        "paramId": 45,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 40,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_fornight_payment_report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_fornight_payment_report",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 41,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_getAllRoles",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_getAllRoles",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 42,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_getMenuItems",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_getMenuItems",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 43,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_getReportVsRole",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_getReportVsRole",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 44,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_getUserDetails",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_getUserDetails",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_userId",
+        "type": "string",
+        "apiId": 44,
+        "paramId": 46,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 45,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_InsertAllPermissions",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_InsertAllPermissions",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 46,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_insertMenuItems",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_insertMenuItems",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "m_moduleId",
+        "type": "number",
+        "apiId": 46,
+        "paramId": 47,
+        "isRequired": 1
+      },
+      {
+        "name": "m_reactClassName",
+        "type": "string",
+        "apiId": 46,
+        "paramId": 48,
+        "isRequired": 1
+      },
+      {
+        "name": "m_reportTitle",
+        "type": "string",
+        "apiId": 46,
+        "paramId": 49,
+        "isRequired": 1
+      },
+      {
+        "name": "m_menuTitle",
+        "type": "string",
+        "apiId": 46,
+        "paramId": 50,
+        "isRequired": 1
+      },
+      {
+        "name": "m_fileName",
+        "type": "string",
+        "apiId": 46,
+        "paramId": 51,
+        "isRequired": 1
+      },
+      {
+        "name": "m_ext",
+        "type": "string",
+        "apiId": 46,
+        "paramId": 52,
+        "isRequired": 1
+      },
+      {
+        "name": "m_endpoint",
+        "type": "string",
+        "apiId": 46,
+        "paramId": 53,
+        "isRequired": 1
+      },
+      {
+        "name": "m_routineName",
+        "type": "string",
+        "apiId": 46,
+        "paramId": 54,
+        "isRequired": 1
+      },
+      {
+        "name": "m_icon",
+        "type": "string",
+        "apiId": 46,
+        "paramId": 55,
+        "isRequired": 1
+      },
+      {
+        "name": "m_title",
+        "type": "string",
+        "apiId": 46,
+        "paramId": 56,
+        "isRequired": 1
+      },
+      {
+        "name": "m_type",
+        "type": "string",
+        "apiId": 46,
+        "paramId": 57,
+        "isRequired": 1
+      },
+      {
+        "name": "m_active",
+        "type": "boolean",
+        "apiId": 46,
+        "paramId": 58,
+        "isRequired": 1
+      },
+      {
+        "name": "m_roleId",
+        "type": "number",
+        "apiId": 46,
+        "paramId": 59,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 47,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_landing_page_nested_fetchMenus",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_landing_page_nested_fetchMenus",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "parentId",
+        "type": "number",
+        "apiId": 47,
+        "paramId": 60,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 48,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_landing_permission_assign",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_landing_permission_assign",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_roleId",
+        "type": "number",
+        "apiId": 48,
+        "paramId": 61,
+        "isRequired": 1
+      },
+      {
+        "name": "p_moduleId",
+        "type": "number",
+        "apiId": 48,
+        "paramId": 62,
+        "isRequired": 1
+      },
+      {
+        "name": "permission",
+        "type": "number",
+        "apiId": 48,
+        "paramId": 63,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 49,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_landing_permission_display",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_landing_permission_display",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_roleId",
+        "type": "number",
+        "apiId": 49,
+        "paramId": 64,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 50,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_liquor_type_list",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_liquor_type_list",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 1,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_log_error_history",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_log_error_history",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_request_id",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 1,
+        "isRequired": 1
+      },
+      {
+        "name": "p_timestamp",
+        "type": "datetime",
+        "apiId": 1,
+        "paramId": 2,
+        "isRequired": 1
+      },
+      {
+        "name": "p_method",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 3,
+        "isRequired": 1
+      },
+      {
+        "name": "p_url",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 4,
+        "isRequired": 1
+      },
+      {
+        "name": "p_app_name",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 5,
+        "isRequired": 1
+      },
+      {
+        "name": "p_auth_token",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 6,
+        "isRequired": 1
+      },
+      {
+        "name": "p_request_body",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 7,
+        "isRequired": 1
+      },
+      {
+        "name": "p_client_info",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 8,
+        "isRequired": 1
+      },
+      {
+        "name": "p_response_body",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 9,
+        "isRequired": 1
+      },
+      {
+        "name": "p_duration",
+        "type": "number",
+        "apiId": 1,
+        "paramId": 10,
+        "isRequired": 1
+      },
+      {
+        "name": "p_status_code",
+        "type": "number",
+        "apiId": 1,
+        "paramId": 11,
+        "isRequired": 1
+      },
+      {
+        "name": "p_serverIp",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 12,
+        "isRequired": 1
+      },
+      {
+        "name": "p_requestBodySizeKB",
+        "type": "number",
+        "apiId": 1,
+        "paramId": 13,
+        "isRequired": 1
+      },
+      {
+        "name": "p_responseBodySizeKB",
+        "type": "number",
+        "apiId": 1,
+        "paramId": 14,
+        "isRequired": 1
+      },
+      {
+        "name": "p_type",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 15,
+        "isRequired": 1
+      },
+      {
+        "name": "p_message",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 16,
+        "isRequired": 1
+      },
+      {
+        "name": "p_status",
+        "type": "string",
+        "apiId": 1,
+        "paramId": 17,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 51,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_master_report_data",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_master_report_data",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "reqParram",
+        "type": "string",
+        "apiId": 51,
+        "paramId": 65,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 52,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_module_permission_assign",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_module_permission_assign",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_roleId",
+        "type": "number",
+        "apiId": 52,
+        "paramId": 66,
+        "isRequired": 1
+      },
+      {
+        "name": "p_moduleId",
+        "type": "number",
+        "apiId": 52,
+        "paramId": 67,
+        "isRequired": 1
+      },
+      {
+        "name": "permission",
+        "type": "number",
+        "apiId": 52,
+        "paramId": 68,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 53,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_module_permission_display",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_module_permission_display",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_roleId",
+        "type": "number",
+        "apiId": 53,
+        "paramId": 69,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 54,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_pending_recovery_report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_pending_recovery_report",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 55,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_report_permission_assign",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_report_permission_assign",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_roleId",
+        "type": "number",
+        "apiId": 55,
+        "paramId": 70,
+        "isRequired": 1
+      },
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 55,
+        "paramId": 71,
+        "isRequired": 1
+      },
+      {
+        "name": "permission",
+        "type": "number",
+        "apiId": 55,
+        "paramId": 72,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 56,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_report_permission_display",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_report_permission_display",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_roleId",
+        "type": "number",
+        "apiId": 56,
+        "paramId": 73,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 57,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_retail_shop_sales_report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_retail_shop_sales_report",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 58,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_shop_sales_report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_shop_sales_report",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 59,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_state_list",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_state_list",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 60,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_testCombinedChart",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_testCombinedChart",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_supplierName",
+        "type": "string",
+        "apiId": 60,
+        "paramId": 74,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 61,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_testCombinedChart2",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_testCombinedChart2",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_LiquorType",
+        "type": "string",
+        "apiId": 61,
+        "paramId": 75,
+        "isRequired": 1
+      },
+      {
+        "name": "p_SupplierName",
+        "type": "string",
+        "apiId": 61,
+        "paramId": 76,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 62,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_wholesale_operations_reportNo99",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_wholesale_operations_reportNo99",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 133,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/dashboard-chart-report-date-location",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": null,
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 161,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/dashboard-log-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportno45",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 161,
+        "paramId": 395,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 154,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/get-depot-dropdown-by-id",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_depot_by_id",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_srmId",
+        "type": "number",
+        "apiId": 154,
+        "paramId": 371,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 173,
+    "appName": "log_reports",
+    "endPoint": "/api/dashboard/mongo/dashboard-log-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "mongo",
+    "query": "dashboardApiLogReport",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 173,
+        "paramId": 425,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 181,
+    "appName": "log_reports",
+    "endPoint": "/api/dashboard/mongo/tnt-depot-log-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "mongo",
+    "query": "depotApiLogReport",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 181,
+        "paramId": 445,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 180,
+    "appName": "log_reports",
+    "endPoint": "/api/dashboard/mongo/tnt-rv-log-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "mongo",
+    "query": "rvShopApiLogReport",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 180,
+        "paramId": 444,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 182,
+    "appName": "log_reports",
+    "endPoint": "/api/dashboard/mongo/tnt-supplier-log-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "mongo",
+    "query": "supplierApiLogReport",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 182,
+        "paramId": 446,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 160,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report-startDate-endDate",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "_dashboard_sp_reportNo399",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 160,
+        "paramId": 393,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 160,
+        "paramId": 394,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 135,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/412",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo412",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 135,
+        "paramId": 312,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 135,
+        "paramId": 313,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 135,
+        "paramId": 314,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 136,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/413",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo413",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 136,
+        "paramId": 315,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 137,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/414",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo414",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 137,
+        "paramId": 316,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 138,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/415",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo415",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 138,
+        "paramId": 317,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 139,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/416",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo416",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 139,
+        "paramId": 318,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 140,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/417",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo417",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 140,
+        "paramId": 319,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 141,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/418",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo418",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 141,
+        "paramId": 320,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 142,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/419",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo419",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 142,
+        "paramId": 321,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 142,
+        "paramId": 322,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 142,
+        "paramId": 323,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 143,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/420",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo420",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 143,
+        "paramId": 324,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 143,
+        "paramId": 325,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 143,
+        "paramId": 326,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 134,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/421",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo421",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 134,
+        "paramId": 309,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 134,
+        "paramId": 310,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 134,
+        "paramId": 311,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 148,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/450",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo450",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 155,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/451",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo451",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 155,
+        "paramId": 372,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 155,
+        "paramId": 373,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 155,
+        "paramId": 374,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 153,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/452",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo452",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 153,
+        "paramId": 367,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 153,
+        "paramId": 368,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 153,
+        "paramId": 369,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 159,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/453",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo453",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 159,
+        "paramId": 389,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 159,
+        "paramId": 390,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 159,
+        "paramId": 391,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 157,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/455",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo455",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 157,
+        "paramId": 378,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 157,
+        "paramId": 379,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 157,
+        "paramId": 380,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 162,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/457",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo457",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 162,
+        "paramId": 396,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 162,
+        "paramId": 397,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 162,
+        "paramId": 398,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 162,
+        "paramId": 399,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 162,
+        "paramId": 400,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 163,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/458",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo458",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 163,
+        "paramId": 401,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 163,
+        "paramId": 402,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 163,
+        "paramId": 403,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 164,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/460",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo460",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 164,
+        "paramId": 404,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 164,
+        "paramId": 405,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 164,
+        "paramId": 406,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 168,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/461",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo461",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 168,
+        "paramId": 412,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 168,
+        "paramId": 413,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 168,
+        "paramId": 414,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 167,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/stock-verification-details-hg-cases",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo47",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_verificationId",
+        "type": "number",
+        "apiId": 167,
+        "paramId": 411,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 170,
+    "appName": "log_reports",
+    "endPoint": "/api/dashboard/tnt/depot-log-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "dashboard_sp_reportno50",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 170,
+        "paramId": 422,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 172,
+    "appName": "log_reports",
+    "endPoint": "/api/dashboard/tnt/rvshop-log-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportno52",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 172,
+        "paramId": 424,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 171,
+    "appName": "log_reports",
+    "endPoint": "/api/dashboard/tnt/supplier-log-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "supplier",
+    "query": "dashboard_sp_reportno51",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 171,
+        "paramId": 423,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 126,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/depot_stock_get_depot",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo408",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 126,
+        "paramId": 272,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 125,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/depot_stock_get_district",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo407",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 125,
+        "paramId": 270,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 124,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/depot_stock_get_region",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo406",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 124,
+        "paramId": 268,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 127,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/depot_stock_overall_today",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo404",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 127,
+        "paramId": 274,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 127,
+        "paramId": 275,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 127,
+        "paramId": 276,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 128,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/depot_stock_overall_yesterday",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo405",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 128,
+        "paramId": 278,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 128,
+        "paramId": 279,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 128,
+        "paramId": 280,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 120,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/depot-stock-verification-detail-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo268",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_verificationId",
+        "type": "number",
+        "apiId": 120,
+        "paramId": 220,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 120,
+        "paramId": 221,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 119,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/depot-stock-verification-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_reportNo267",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 119,
+        "paramId": 215,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 119,
+        "paramId": 216,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 119,
+        "paramId": 217,
+        "isRequired": 1
+      },
+      {
+        "name": "p_fromDate",
+        "type": "date",
+        "apiId": 119,
+        "paramId": 218,
+        "isRequired": 1
+      },
+      {
+        "name": "p_todate",
+        "type": "date",
+        "apiId": 119,
+        "paramId": 219,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 169,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/rv-opening-stock-verification",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo48",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 169,
+        "paramId": 417,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 169,
+        "paramId": 418,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 169,
+        "paramId": 419,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 169,
+        "paramId": 420,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 169,
+        "paramId": 421,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 118,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/rv-stock-verification-detail-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo266",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_verficationId",
+        "type": "number",
+        "apiId": 118,
+        "paramId": 213,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 118,
+        "paramId": 214,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 117,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/rv-stock-verification-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo265",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 117,
+        "paramId": 208,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 117,
+        "paramId": 209,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 117,
+        "paramId": 210,
+        "isRequired": 1
+      },
+      {
+        "name": "p_fromDate",
+        "type": "date",
+        "apiId": 117,
+        "paramId": 211,
+        "isRequired": 1
+      },
+      {
+        "name": "p_todate",
+        "type": "date",
+        "apiId": 117,
+        "paramId": 212,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 152,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/tnt-api-config-delete-query",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "sp_delete_api_config",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_apiId",
+        "type": "number",
+        "apiId": 152,
+        "paramId": 366,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 149,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/tnt-api-config-insert-query",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "sp_insert_api_config",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_appName",
+        "type": "string",
+        "apiId": 149,
+        "paramId": 340,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endPoint",
+        "type": "string",
+        "apiId": 149,
+        "paramId": 341,
+        "isRequired": 1
+      },
+      {
+        "name": "p_method",
+        "type": "string",
+        "apiId": 149,
+        "paramId": 342,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isDbconnect",
+        "type": "number",
+        "apiId": 149,
+        "paramId": 343,
+        "isRequired": 1
+      },
+      {
+        "name": "p_query",
+        "type": "string",
+        "apiId": 149,
+        "paramId": 344,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isTokenRequired",
+        "type": "number",
+        "apiId": 149,
+        "paramId": 345,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isDynamic",
+        "type": "number",
+        "apiId": 149,
+        "paramId": 346,
+        "isRequired": 1
+      },
+      {
+        "name": "p_directResponse",
+        "type": "string",
+        "apiId": 149,
+        "paramId": 347,
+        "isRequired": 1
+      },
+      {
+        "name": "p_rateLimitPerMinutes",
+        "type": "number",
+        "apiId": 149,
+        "paramId": 348,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isActive",
+        "type": "number",
+        "apiId": 149,
+        "paramId": 349,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isSupplierApi",
+        "type": "number",
+        "apiId": 149,
+        "paramId": 350,
+        "isRequired": 1
+      },
+      {
+        "name": "p_params",
+        "type": "string",
+        "apiId": 149,
+        "paramId": 351,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 151,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/tnt-api-config-select-by-id-query",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "sp_select_api_config",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_apiId",
+        "type": "number",
+        "apiId": 151,
+        "paramId": 365,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 150,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/tnt-api-config-update-query",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "sp_update_api_config",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_apiId",
+        "type": "number",
+        "apiId": 150,
+        "paramId": 352,
+        "isRequired": 1
+      },
+      {
+        "name": "p_appName",
+        "type": "string",
+        "apiId": 150,
+        "paramId": 353,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endPoint",
+        "type": "string",
+        "apiId": 150,
+        "paramId": 354,
+        "isRequired": 1
+      },
+      {
+        "name": "p_method",
+        "type": "string",
+        "apiId": 150,
+        "paramId": 355,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isDbconnect",
+        "type": "number",
+        "apiId": 150,
+        "paramId": 356,
+        "isRequired": 1
+      },
+      {
+        "name": "p_query",
+        "type": "string",
+        "apiId": 150,
+        "paramId": 357,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isTokenRequired",
+        "type": "number",
+        "apiId": 150,
+        "paramId": 358,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isDynamic",
+        "type": "number",
+        "apiId": 150,
+        "paramId": 359,
+        "isRequired": 1
+      },
+      {
+        "name": "p_directResponse",
+        "type": "string",
+        "apiId": 150,
+        "paramId": 360,
+        "isRequired": 1
+      },
+      {
+        "name": "p_rateLimitPerMinutes",
+        "type": "number",
+        "apiId": 150,
+        "paramId": 361,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isActive",
+        "type": "number",
+        "apiId": 150,
+        "paramId": 362,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isSupplierApi",
+        "type": "number",
+        "apiId": 150,
+        "paramId": 363,
+        "isRequired": 1
+      },
+      {
+        "name": "p_params",
+        "type": "string",
+        "apiId": 150,
+        "paramId": 364,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 166,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/utility/utility_insert_rv_shop_opening_balance_correction",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "utility_insert_rv_shop_opening_balance_correction",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_jsonData",
+        "type": "string",
+        "apiId": 166,
+        "paramId": 410,
+        "isRequired": 1
+      },
+      {
+        "name": "p_verificationId",
+        "type": "number",
+        "apiId": 166,
+        "paramId": 415,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 165,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/utility/utility_opening_balance_veri_on_depot_iward",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "utility_opening_balance_veri_on_depot_iward",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_hologramNos",
+        "type": "string",
+        "apiId": 165,
+        "paramId": 407,
+        "isRequired": 1
+      },
+      {
+        "name": "p_caseNos",
+        "type": "string",
+        "apiId": 165,
+        "paramId": 408,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopId",
+        "type": "number",
+        "apiId": 165,
+        "paramId": 409,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 179,
+    "appName": "utility",
+    "endPoint": "/api/utility/utility_update_back_date_sale",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "utility_cron_dashboard_back_date_sale",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_date",
+        "type": "date",
+        "apiId": 179,
+        "paramId": 443,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 175,
+    "appName": "utility",
+    "endPoint": "/api/utility/utility_update_stock_verification_permission",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "utility_update_stock_verification_permission",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_permission",
+        "type": "number",
+        "apiId": 175,
+        "paramId": 430,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopId",
+        "type": "number",
+        "apiId": 175,
+        "paramId": 431,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 177,
+    "appName": "log_reports",
+    "endPoint": "/cron/mysql-to-mongo/log-history",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "-",
+    "query": null,
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "serverName",
+        "type": "string",
+        "apiId": 177,
+        "paramId": 439,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 187,
+    "appName": "cron_management",
+    "endPoint": "/dashboard/utility-cron-manual-management-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_cron_manual_management_report",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 188,
+    "appName": "cron_management",
+    "endPoint": "/dashboard/utility-cron-manual-update-status",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_cron_update_status",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_cronId",
+        "type": "number",
+        "apiId": 188,
+        "paramId": 462,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startTime",
+        "type": "datetime",
+        "apiId": 188,
+        "paramId": 463,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endTime",
+        "type": "datetime",
+        "apiId": 188,
+        "paramId": 464,
+        "isRequired": 1
+      },
+      {
+        "name": "p_status",
+        "type": "string",
+        "apiId": 188,
+        "paramId": 465,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 158,
+    "appName": "scm_dashboard",
+    "endPoint": "/depot/dashboard-chart-report-date-depot",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": null,
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 158,
+        "paramId": 385,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 158,
+        "paramId": 386,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 158,
+        "paramId": 387,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 158,
+        "paramId": 388,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 184,
+    "appName": "tnt_dashboard",
+    "endPoint": "/depot/depot-wise-stock-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "dashboard_sp_reportNo501",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 184,
+        "paramId": 453,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 184,
+        "paramId": 454,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 184,
+        "paramId": 455,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 184,
+        "paramId": 456,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 184,
+        "paramId": 457,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 186,
+    "appName": "old_rv_sales",
+    "endPoint": "/rvsales/utility-delete-upload-data-date-wise",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvsales",
+    "query": "dashboard_delete_data_date_wise",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "tableId",
+        "type": "number",
+        "apiId": 186,
+        "paramId": 460,
+        "isRequired": 1
+      },
+      {
+        "name": "p_date",
+        "type": "date",
+        "apiId": 186,
+        "paramId": 461,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 185,
+    "appName": "old_rv_sales",
+    "endPoint": "/rvsales/utility-fetch-upload-data",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvsales",
+    "query": "dashboard_uploaded_report_for_delete",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 185,
+        "paramId": 458,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 185,
+        "paramId": 459,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 97,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-chart-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 97,
+        "paramId": 141,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 96,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-chart-report-date",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 96,
+        "paramId": 138,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 96,
+        "paramId": 139,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 96,
+        "paramId": 140,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 101,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-chart-report-date-location",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 101,
+        "paramId": 156,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 101,
+        "paramId": 157,
+        "isRequired": 1
+      },
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 101,
+        "paramId": 158,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 101,
+        "paramId": 159,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 101,
+        "paramId": 160,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 101,
+        "paramId": 161,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 108,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-chart-report-date-reg-dis",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 108,
+        "paramId": 181,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 108,
+        "paramId": 182,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 108,
+        "paramId": 183,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 108,
+        "paramId": 184,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 108,
+        "paramId": 185,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 114,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-chart-report-district",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 114,
+        "paramId": 202,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 114,
+        "paramId": 203,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 98,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-chart-report-location",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 98,
+        "paramId": 142,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 98,
+        "paramId": 143,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 98,
+        "paramId": 144,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 98,
+        "paramId": 145,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 132,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-chart-report-location-product-startDate",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo411",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 132,
+        "paramId": 297,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 132,
+        "paramId": 298,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 132,
+        "paramId": 299,
+        "isRequired": 1
+      },
+      {
+        "name": "p_productId",
+        "type": "number",
+        "apiId": 132,
+        "paramId": 300,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 132,
+        "paramId": 301,
+        "isRequired": 1
+      },
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 132,
+        "paramId": 302,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 176,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-chart-report-location-product-startDate-endDate",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": null,
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 176,
+        "paramId": 432,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 176,
+        "paramId": 433,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 176,
+        "paramId": 434,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 176,
+        "paramId": 435,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 176,
+        "paramId": 436,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 176,
+        "paramId": 437,
+        "isRequired": 1
+      },
+      {
+        "name": "p_productId",
+        "type": "number",
+        "apiId": 176,
+        "paramId": 438,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 110,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-chart-report-location-startDate",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 110,
+        "paramId": 191,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 110,
+        "paramId": 192,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 110,
+        "paramId": 193,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 110,
+        "paramId": 194,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 110,
+        "paramId": 195,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 112,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-chart-report-region",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 112,
+        "paramId": 198,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 112,
+        "paramId": 199,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 94,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-chart-report",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 94,
+        "paramId": 134,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 95,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-chart-report-date",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 95,
+        "paramId": 135,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 95,
+        "paramId": 136,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 95,
+        "paramId": 137,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 100,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-chart-report-date-location",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 100,
+        "paramId": 150,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 100,
+        "paramId": 151,
+        "isRequired": 1
+      },
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 100,
+        "paramId": 152,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 100,
+        "paramId": 153,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 100,
+        "paramId": 154,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 100,
+        "paramId": 155,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 107,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-chart-report-date-reg-dis",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 107,
+        "paramId": 176,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 107,
+        "paramId": 177,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 107,
+        "paramId": 178,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 107,
+        "paramId": 179,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 107,
+        "paramId": 180,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 103,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-chart-report-date-supplier",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 103,
+        "paramId": 164,
+        "isRequired": 1
+      },
+      {
+        "name": "p_supplierId",
+        "type": "number",
+        "apiId": 103,
+        "paramId": 165,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 103,
+        "paramId": 166,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 103,
+        "paramId": 167,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 113,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-chart-report-district",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 113,
+        "paramId": 200,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 113,
+        "paramId": 201,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 99,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-chart-report-location",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 99,
+        "paramId": 146,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 99,
+        "paramId": 147,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 99,
+        "paramId": 148,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 99,
+        "paramId": 149,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 109,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-chart-report-location-startDate",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 109,
+        "paramId": 186,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 109,
+        "paramId": 187,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 109,
+        "paramId": 188,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 109,
+        "paramId": 189,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 109,
+        "paramId": 190,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 111,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-chart-report-region",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 111,
+        "paramId": 196,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 111,
+        "paramId": 197,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 102,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-chart-report-supplier",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 102,
+        "paramId": 162,
+        "isRequired": 1
+      },
+      {
+        "name": "p_supplierId",
+        "type": "number",
+        "apiId": 102,
+        "paramId": 163,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 178,
+    "appName": "scm_main",
+    "endPoint": "/scmMain/dashboard-chart-report-date",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scmMain",
+    "query": null,
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 178,
+        "paramId": 440,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 178,
+        "paramId": 441,
+        "isRequired": 1
+      },
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 178,
+        "paramId": 442,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 174,
+    "appName": "scm_dashboard",
+    "endPoint": "/scmMain/dashboard-chart-report-date-depot",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scmMain",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 174,
+        "paramId": 426,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 174,
+        "paramId": 427,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 174,
+        "paramId": 428,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 174,
+        "paramId": 429,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 183,
+    "appName": "scm_main",
+    "endPoint": "/scmMain/dashboard-chart-report-date-location",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scmMain",
+    "query": null,
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 183,
+        "paramId": 447,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 183,
+        "paramId": 448,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 183,
+        "paramId": 449,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 183,
+        "paramId": 450,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 183,
+        "paramId": 451,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 183,
+        "paramId": 452,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 105,
+    "appName": "supplier_dashboard",
+    "endPoint": "/supplier/dashboard-chart-report-date-supplier",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "supplier",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 105,
+        "paramId": 170,
+        "isRequired": 1
+      },
+      {
+        "name": "p_supplierId",
+        "type": "number",
+        "apiId": 105,
+        "paramId": 171,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 105,
+        "paramId": 172,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 105,
+        "paramId": 173,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 104,
+    "appName": "supplier_dashboard",
+    "endPoint": "/supplier/dashboard-chart-report-supplier",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "supplier",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 104,
+        "paramId": 168,
+        "isRequired": 1
+      },
+      {
+        "name": "p_supplierId",
+        "type": "number",
+        "apiId": 104,
+        "paramId": 169,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 115,
+    "appName": "tnt_dashboard",
+    "endPoint": "/tnt/hologram-case-tracking",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_scanNumber",
+        "type": "string",
+        "apiId": 115,
+        "paramId": 204,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isCaseScan",
+        "type": "number",
+        "apiId": 115,
+        "paramId": 205,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 106,
+    "appName": "scm_dashboard",
+    "endPoint": "/tnt/tnt-log-access-reports",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "tnt_log_access_report",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "startDateTime",
+        "type": "datetime",
+        "apiId": 106,
+        "paramId": 174,
+        "isRequired": 1
+      },
+      {
+        "name": "p_responseTime",
+        "type": "number",
+        "apiId": 106,
+        "paramId": 175,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 116,
+    "appName": "tnt_dashboard",
+    "endPoint": "/tnt/tracking/case-hologram-tracking",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "dashboard_sp_reportNo26",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_scanNumber",
+        "type": "string",
+        "apiId": 116,
+        "paramId": 206,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isCaseScan",
+        "type": "number",
+        "apiId": 116,
+        "paramId": 207,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 144,
+    "appName": "scm_dashboard",
+    "endPoint": "/utility/tnt-utility-get-all-query",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_Get_dashboard_utility_query_template",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 147,
+    "appName": "scm_dashboard",
+    "endPoint": "/utility/tnt-utility-get-data-by-id-query",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_GetDataById_dashboard_utility_query_template",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_queryId",
+        "type": "number",
+        "apiId": 147,
+        "paramId": 338,
+        "isRequired": 1
+      }
+    ]
+  },
+  {
+    "apiId": 145,
+    "appName": "scm_dashboard",
+    "endPoint": "/utility/tnt-utility-insert-query",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_Insert_Dashboard_Utility_Query_Template",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_serverName",
+        "type": "string",
+        "apiId": 145,
+        "paramId": 327,
+        "isRequired": 1
+      },
+      {
+        "name": "p_templateName",
+        "type": "string",
+        "apiId": 145,
+        "paramId": 328,
+        "isRequired": 1
+      },
+      {
+        "name": "p_dbName",
+        "type": "string",
+        "apiId": 145,
+        "paramId": 329,
+        "isRequired": 1
+      },
+      {
+        "name": "p_queryDetails",
+        "type": "string",
+        "apiId": 145,
+        "paramId": 330,
+        "isRequired": 1
+      },
+      {
+        "name": "p_reportTitle",
+        "type": "string",
+        "apiId": 145,
+        "paramId": 331,
+        "isRequired": 1
+      }
+    ]
+  },
+   {
+    "apiId": 194,
+    "appName": "scm_dashboard",
+    "endPoint": "/supplier/dashboard-chart-report-from-to-date-supplier",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scmMain",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 194,
+        "paramId": 466,
+        "isRequired": 1
+      },
+      {
+        "name": "p_supplierId",
+        "type": "number",
+        "apiId": 194,
+        "paramId": 467,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 194,
+        "paramId": 468,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 194,
+        "paramId": 469,
+        "isRequired": 1
+      }
+    ]
+  },
+   {
+    "apiId": 197,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/dashboard/report/423",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo423",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 197,
+        "paramId": 476,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 197,
+        "paramId": 477,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 197,
+        "paramId": 478,
+        "isRequired": 1
+      }
+    ]
+  },
+   {
+    "apiId": 198,
+    "appName": "supplier_dashboard",
+    "endPoint": "/api/dashboard/tnt/supplier-device-audit-logs",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "supplier",
+    "query": "dashboard_device_audit_logs",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 198,
+        "paramId": 479,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 200,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/dashboard/tnt/rvshop-device-audit-logs",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_device_audit_logs",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 200,
+        "paramId": 481,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 199,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/dashboard/tnt/depot-device-audit-logs",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "dashboard_device_audit_logs",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_dateTime",
+        "type": "datetime",
+        "apiId": 199,
+        "paramId": 480,
+        "isRequired": 1
+      }
+    ]
+  },
+   {
+    "apiId": 201,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/dashboard/report/465",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo465",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 201,
+        "paramId": 482,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 201,
+        "paramId": 483,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 201,
+        "paramId": 484,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 202,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard_sp_authenticateUser",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "",
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_username",
+        "type": "string",
+        "apiId": 202,
+        "paramId": 485,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 203,
+    "appName": "supplier_dashboard",
+    "endPoint": "/api/dashboard/report/329",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "supplier",
+    "query": "dashboard_sp_reportNo329",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_supplierId",
+        "type": "number",
+        "apiId": 203,
+        "paramId": 486,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 203,
+        "paramId": 487,
+        "isRequired": 1
+      }
+    ]
+  },
+      {
+    "apiId": 204,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/get/user-type-list",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_usertype",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+    {
+    "apiId": 205,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/get/user-roles",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_user_roles",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_userTypeId",
+        "type": "number",
+        "apiId": 205,
+        "paramId": 488,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 206,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/active-inactive/reports",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_sp_active_inactive_report",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_userTypeId",
+        "type": "number",
+        "apiId": 206,
+        "paramId": 489,
+        "isRequired": 1
+      },
+      {
+        "name": "p_roleId",
+        "type": "number",
+        "apiId": 206,
+        "paramId": 490,
+        "isRequired": 1
+      },
+      {
+        "name": "p_isActive",
+        "type": "number",
+        "apiId": 206,
+        "paramId": 491,
+        "isRequired": 1
+      }
+    ]
+  },
+      {
+    "apiId": 207,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/dashboard/report/431",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo431",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 207,
+        "paramId": 492,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 207,
+        "paramId": 493,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 207,
+        "paramId": 494,
+        "isRequired": 1
+      },
+      {
+        "name": "p_status",
+        "type": "string",
+        "apiId": 207,
+        "paramId": 495,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 208,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/rvshop/dashboard-report-region-district-shop-without-date",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": null,
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 208,
+        "paramId": 496,
+        "isRequired": 1
+      },
+      {
+        "name": "p_regionId",
+        "type": "number",
+        "apiId": 208,
+        "paramId": 497,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 208,
+        "paramId": 498,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shopNo",
+        "type": "number",
+        "apiId": 208,
+        "paramId": 499,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 209,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/506",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scmMain",
+    "query": "dashboard_sp_reportNo506",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 209,
+        "paramId": 500,
+        "isRequired": 1
+      },
+      {
+        "name": "p_status",
+        "type": "number",
+        "apiId": 209,
+        "paramId": 501,
+        "isRequired": 1
+      }
+    ]
+  },
+     {
+    "apiId": 210,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/data/bulk-download",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": null,
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 210,
+        "paramId": 502,
+        "isRequired": 1
+      },
+      {
+        "name": "p_districtId",
+        "type": "number",
+        "apiId": 210,
+        "paramId": 503,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 210,
+        "paramId": 504,
+        "isRequired": 1
+      }
+    ]
+  },
+      {
+    "apiId": 211,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/466",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scmMain",
+    "query": "dashboard_sp_reportNo466",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 211,
+        "paramId": 505,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 211,
+        "paramId": 506,
+        "isRequired": 1
+      }
+    ]
+  },
+      {
+    "apiId": 212,
+    "appName": "tnt_dashboard",
+    "endPoint": "/api/dashboard/report/467",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "depot",
+    "query": "dashboard_sp_reportNo467",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 212,
+        "paramId": 507,
+        "isRequired": 1
+      }
+    ]
+  },
+      {
+    "apiId": 213,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/468",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scmMain",
+    "query": "dashboard_sp_reportNo468",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 213,
+        "paramId": 508,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 214,
+    "appName": "scm_dashboard",
+    "endPoint": "/scm/dashboard-cb-report-depot",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scmMain",
+    "query": null,
+    "isTokenRequired": 0,
+    "isDynamic": 0,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_reportId",
+        "type": "number",
+        "apiId": 214,
+        "paramId": 509,
+        "isRequired": 1
+      },
+      {
+        "name": "p_depotId",
+        "type": "number",
+        "apiId": 214,
+        "paramId": 510,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 214,
+        "paramId": 511,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 215,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/525",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scmMain",
+    "query": "dashboard_sp_reportNo525",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_licenseType",
+        "type": "number",
+        "apiId": 215,
+        "paramId": 512,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 215,
+        "paramId": 513,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 215,
+        "paramId": 514,
+        "isRequired": 1
+      }
+    ]
+  },
+      {
+    "apiId": 216,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/get/fl2fl3/type/list",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_fl2fl3_type",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+    {
+    "apiId": 217,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/get/fl2fl3/name",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_get_fl2fl3_name",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_type",
+        "type": "string",
+        "apiId": 217,
+        "paramId": 515,
+        "isRequired": 1
+      }
+    ]
+  },
+   {
+    "apiId": 218,
+    "appName": "scm_dashboard",
+    "endPoint": "/api/dashboard/report/535",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scmMain",
+    "query": "dashboard_sp_reportNo535",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": null,
+    "params": [
+      {
+        "name": "p_fl2fl3Type",
+        "type": "string",
+        "apiId": 218,
+        "paramId": 516,
+        "isRequired": 1
+      },
+      {
+        "name": "p_fl2fl2Id",
+        "type": "number",
+        "apiId": 218,
+        "paramId": 517,
+        "isRequired": 1
+      },
+      {
+        "name": "p_startDate",
+        "type": "date",
+        "apiId": 218,
+        "paramId": 518,
+        "isRequired": 1
+      },
+      {
+        "name": "p_endDate",
+        "type": "date",
+        "apiId": 218,
+        "paramId": 519,
+        "isRequired": 1
+      }
+    ]
+  },
+   {
+    "apiId": 220,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/dashboard/create/transfer/shop/member",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "CreateMemberCompleteRecord",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_uan",
+        "type": "string",
+        "apiId": 220,
+        "paramId": 521,
+        "isRequired": 1
+      },
+      {
+        "name": "p_adhar",
+        "type": "string",
+        "apiId": 220,
+        "paramId": 522,
+        "isRequired": 1
+      },
+      {
+        "name": "p_dob",
+        "type": "date",
+        "apiId": 220,
+        "paramId": 523,
+        "isRequired": 1
+      },
+      {
+        "name": "p_doj",
+        "type": "date",
+        "apiId": 220,
+        "paramId": 524,
+        "isRequired": 1
+      },
+      {
+        "name": "p_name",
+        "type": "string",
+        "apiId": 220,
+        "paramId": 525,
+        "isRequired": 1
+      },
+      {
+        "name": "p_category",
+        "type": "string",
+        "apiId": 220,
+        "paramId": 526,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shop_worked",
+        "type": "string",
+        "apiId": 220,
+        "paramId": 527,
+        "isRequired": 1
+      },
+      {
+        "name": "p_district_name",
+        "type": "string",
+        "apiId": 220,
+        "paramId": 528,
+        "isRequired": 1
+      },
+      {
+        "name": "p_shop_no",
+        "type": "string",
+        "apiId": 220,
+        "paramId": 529,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 219,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/dashboard/get/shop/member",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "GetMemberFromOriginalData",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_uan",
+        "type": "string",
+        "apiId": 219,
+        "paramId": 520,
+        "isRequired": 1
+      }
+    ]
+  },
+    {
+    "apiId": 221,
+    "appName": "rvshop_dashboard",
+    "endPoint": "/api/dashboard/report/542",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "rvshop",
+    "query": "dashboard_sp_reportNo542",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": []
+  },
+  {
+    "apiId": 146,
+    "appName": "scm_dashboard",
+    "endPoint": "/utility/tnt-utility-update-query",
+    "method": "POST",
+    "isDbconnect": 1,
+    "dbName": "scm",
+    "query": "dashboard_Update_Dashboard_Utility_Query_Template",
+    "isTokenRequired": 0,
+    "isDynamic": 1,
+    "directResponse": null,
+    "rateLimitPerMinutes": 1000,
+    "params": [
+      {
+        "name": "p_queryId",
+        "type": "number",
+        "apiId": 146,
+        "paramId": 332,
+        "isRequired": 1
+      },
+      {
+        "name": "p_serverName",
+        "type": "string",
+        "apiId": 146,
+        "paramId": 333,
+        "isRequired": 1
+      },
+      {
+        "name": "p_templateName",
+        "type": "string",
+        "apiId": 146,
+        "paramId": 334,
+        "isRequired": 1
+      },
+      {
+        "name": "p_dbName",
+        "type": "string",
+        "apiId": 146,
+        "paramId": 335,
+        "isRequired": 1
+      },
+      {
+        "name": "p_queryDetails",
+        "type": "string",
+        "apiId": 146,
+        "paramId": 336,
+        "isRequired": 1
+      },
+      {
+        "name": "p_reportTitle",
+        "type": "string",
+        "apiId": 146,
+        "paramId": 337,
+        "isRequired": 1
+      }
+    ]
+  }
+]

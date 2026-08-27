@@ -1,0 +1,214 @@
+import dynamic from "next/dynamic";
+const Select = dynamic(() => import("react-select"), { ssr: false });
+import React, { useState, useEffect } from "react";
+import "react-datepicker/dist/react-datepicker.css";
+import MultiColorButton from "@/component/multicolorButton";
+import GenericDropdown from '@/component/generic-dropdown/generic-dropdown';
+import fetchDynamicData from '@/shared/fetch-apis/fetch-dynamic-api/fetchDynamicData';
+import CancelIcon from '@mui/icons-material/Cancel';
+
+const FilterRegionDistrictShopSrm = ({ onFilterChange, srmId, srmName }) => {
+    const [selectedDistrict, setSelectedDistrict] = useState(0);
+    // const [selectedRegion, setSelectedRegion] = useState(0);
+    const [selectedShopNo, setSelectedShopNo] = useState(0);
+    // const [srmId, setSrmId] = useState([]);
+    const [districtId, setDistrictId] = useState([]);
+    const [shopNo, setShopNo] = useState([]);
+    const [isLoading, setIsLoading] = useState(false);
+    const [error, setError] = useState("");
+    const [initialLoad, setInitialLoad] = useState(true);
+
+    useEffect(() => {
+        if (
+            initialLoad &&
+            selectedDistrict !== null &&
+            selectedShopNo !== null &&
+            srmId !== null
+        ) {
+            handleSubmit();
+            setInitialLoad(false);
+        }
+    }, [selectedShopNo, selectedDistrict, srmId]);
+
+    useEffect(() => {
+        if (srmId) {
+            const fetchData = async () => {
+                setIsLoading(true);
+                setError("");
+
+                try {
+                    const params = {
+                        p_regionId: Number(srmId)
+                    };
+
+                    const data = await fetchDynamicData(8, params);
+                    console.log("district dropdown", data.data);
+                    if (data.data) {
+                        setDistrictId(
+                            data.data && data.data.length > 0 ?
+                                [
+                                    { districtId: "0", districtName: "All Districts" },
+                                    ...data.data.map((shop) => ({
+                                        districtId: shop.districtId,
+                                        districtName: shop.districtName
+                                    }))
+                                ]
+                                : []
+                        );
+                    } else if (data.response && data.status === false) {
+                        console.error("district dropdown error:", data?.response?.data);
+                    } else {
+                        console.error("district dropdown error:", data.message);
+                    }
+                } catch (error) {
+                    setError("Failed to fetch districts.");
+                    console.log(error);
+                } finally {
+                    setIsLoading(false);
+                }
+            };
+            fetchData();
+        }
+    }, [srmId]);
+
+    useEffect(() => {
+        if (selectedDistrict) {
+            const fetchData = async () => {
+                setIsLoading(true);
+                setError("");
+                debugger;
+                try {
+                    const params = {
+                        p_districtId: Number(selectedDistrict)
+                    };
+
+                    const data = await fetchDynamicData(11, params);
+                    console.log("shop dropdown", [
+                        { shopId: 0, shopNo: "All Shops" },
+                        ...data.data.map((shop) => ({
+                            shopId: Number(shop.shopNo),
+                            shopNo: shop.shopNo
+                        }))
+                    ]);
+                    if (data.data) {
+                        // setShopNo(data.data);
+                        setShopNo(
+                            data.data && data.data.length > 0 ?
+                                [
+                                    { shopId: "0", shopNo: "All Shops" },
+                                    ...data.data.map((shop) => ({
+                                        shopId: shop.shopNo,
+                                        shopNo: shop.shopNo
+                                    }))
+                                ]
+                                : []
+                        );
+                    } else if (data.response && data.status === false) {
+                        console.error("shop dropdown error:", data?.response?.data);
+                    } else {
+                        console.error("shop dropdown error:", data.message);
+                    }
+                } catch (error) {
+                    setError("Failed to fetch shops.");
+                    console.error(error);
+                } finally {
+                    setIsLoading(false);
+                }
+            };
+            fetchData();
+        }
+    }, [selectedDistrict]);
+
+
+    const handleDistrictSelection = (values) => {
+        setShopNo([]);
+        if (values.value === 0) {
+            setSelectedDistrict(0);
+            setSelectedShopNo(0);
+            onFilterChange({
+                selectedRegion: srmId,
+                selectedDistrict: 0,
+                selectedShopNo: 0,
+            });
+        } else {
+            setSelectedDistrict(values.value);
+            setSelectedShopNo(0);
+            onFilterChange({
+                selectedRegion: srmId,
+                selectedDistrict: values.value,
+                selectedShopNo: 0,
+            });
+        }
+    };
+
+    const handleShopSelection = (values) => {
+
+        if (values.value === 0) {
+            setSelectedShopNo(0);
+            onFilterChange({
+                selectedRegion: srmId,
+                selectedDistrict: selectedDistrict,
+                selectedShopNo: 0,
+            });
+        } else {
+            setSelectedShopNo(values.value);
+            onFilterChange({
+                selectedRegion: srmId,
+                selectedDistrict: selectedDistrict,
+                selectedShopNo: values.value,
+            });
+        }
+    };
+
+    const handleSubmit = () => {
+        onFilterChange({
+            selectedRegion: srmId,
+            selectedDistrict: selectedDistrict,
+            selectedShopNo: selectedShopNo,
+        });
+    };
+
+    return (
+        <div className='box box-body py-3 z-30 flex-row items-center justify-start flex-wrap gap-2 border-none drop-shadow-lg'>
+            {/* Display Loader */}
+            {isLoading && <div className="text-center">Loading...</div>}
+
+            {/* Display Error Message */}
+            {error && <div className="text-red-600">{error}</div>}
+
+            {/* Region Dropdown */}
+            <span className="p-2 rounded-md border-2 border-gray-300 font-semibold text-gray-700"> Region Name:
+                <span className="text-blue-600"> {srmName}</span>
+            </span>
+
+            {/* District Dropdown */}
+            {districtId.length > 0 && srmId !== 0 && (
+                <>
+                    <GenericDropdown
+                        classProp={`min-w-40`}
+                        data={districtId}
+                        valueKey="districtId" // Key in data to be used as value
+                        labelKey="districtName" // Key in data to be used as label
+                        placeholder="--Select District--"
+                        onSelectionChange={handleDistrictSelection}
+                    />
+
+                    {/* Shop Number Dropdown */}
+                    {selectedDistrict && shopNo.length > 0 ? (
+                        <GenericDropdown
+                            classProp={`min-w-40`}
+                            data={shopNo}
+                            valueKey="shopId" // Key in data to be used as value
+                            labelKey="shopNo" // Key in data to be used as label
+                            placeholder="--Select Shop Number--"
+                            onSelectionChange={handleShopSelection}
+                        />
+                    ) : null}
+                </>
+            )}
+
+        </div>
+    );
+};
+
+export default FilterRegionDistrictShopSrm;

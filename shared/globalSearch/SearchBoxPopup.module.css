@@ -1,0 +1,15 @@
+/* SearchBoxPopup.module.css */
+.modalEnter {
+    animation: modalEnter 0.3s ease-out forwards;
+  }
+  
+  @keyframes modalEnter {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }

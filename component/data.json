@@ -1,0 +1,5437 @@
+[
+    {
+        "jsonTitle": "sp_getProductNameRecords",
+        "JsonResult": [
+            {
+                "productName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules",
+                "total_count": 1156074
+            },
+            {
+                "productName": "string",
+                "total_count": 10
+            },
+            {
+                "productName": "Trial product",
+                "total_count": 105
+            },
+            {
+                "productName": "Pantoprazole for Injection BP 40 mg",
+                "total_count": 8518776
+            },
+            {
+                "productName": "Ceftriaxone Injection IP",
+                "total_count": 205
+            },
+            {
+                "productName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules",
+                "total_count": 1462366
+            },
+            {
+                "productName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP",
+                "total_count": 428743
+            },
+            {
+                "productName": "Pantoprazole Gastro-resistant Tablets IP 40 mg",
+                "total_count": 3365004
+            },
+            {
+                "productName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP",
+                "total_count": 64553
+            },
+            {
+                "productName": "Pantoprazole and Domperidone Capsules",
+                "total_count": 284089
+            },
+            {
+                "productName": "Ceftriaxone Injection IP",
+                "total_count": 23194506
+            },
+            {
+                "productName": "Ceftriaxone & Tazobactam for Injection",
+                "total_count": 3679028
+            },
+            {
+                "productName": "Pantoprazole for Injection BP 40 mg",
+                "total_count": 5146253
+            },
+            {
+                "productName": "Pantoprazole and Domperidone  Capsules",
+                "total_count": 4716383
+            },
+            {
+                "productName": "CEFTRIAXONE AND SULBACTAM FOR INJECTION IP",
+                "total_count": 9438350
+            },
+            {
+                "productName": "Amikacin Injection IP",
+                "total_count": 11688993
+            },
+            {
+                "productName": "Meropenem Injection IP 1 g",
+                "total_count": 1105839
+            },
+            {
+                "productName": "Cefpodoxime Tablets IP 200 mg",
+                "total_count": 4197898
+            },
+            {
+                "productName": "Mero inj 500 Mg",
+                "total_count": 1113
+            },
+            {
+                "productName": "Meganeuron OD +",
+                "total_count": 2919
+            },
+            {
+                "productName": "Pantoprazole Gastro-resistant Tablets IP 40 mg",
+                "total_count": 1049445
+            },
+            {
+                "productName": "Ceftriaxone Injection IP",
+                "total_count": 50322
+            },
+            {
+                "productName": "Ceftriaxone Injection IP",
+                "total_count": 2
+            },
+            {
+                "productName": "CEFTRIAXONE INJECTION IP",
+                "total_count": 3006952
+            },
+            {
+                "productName": "Tablet",
+                "total_count": 43
+            },
+            {
+                "productName": "Ceftriaxone Injection IP",
+                "total_count": 43
+            },
+            {
+                "productName": "Ceftriaxone Injection IP",
+                "total_count": 43
+            },
+            {
+                "productName": "Ceftriaxone Injection IP",
+                "total_count": 43
+            },
+            {
+                "productName": "Pantoprazole for Injection BP 40 mg",
+                "total_count": 699
+            },
+            {
+                "productName": "string",
+                "total_count": 20
+            },
+            {
+                "productName": "MONOCEF 250 MG",
+                "total_count": 100
+            },
+            {
+                "productName": "ARGEHEALTHCRAFT",
+                "total_count": 15
+            }
+        ]
+    },
+    {
+        "jsonTitle": "sp_getProductionReport",
+        "JsonResult": [
+            {
+                "BatchNo": "ARG543",
+                "TotalCount": 15
+            },
+            {
+                "BatchNo": "BN100",
+                "TotalCount": 105
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "DLH230190",
+                "TotalCount": 1350
+            },
+            {
+                "BatchNo": "DLH230192",
+                "TotalCount": 6338
+            },
+            {
+                "BatchNo": "DLH230193",
+                "TotalCount": 3546
+            },
+            {
+                "BatchNo": "DLH230295",
+                "TotalCount": 66330
+            },
+            {
+                "BatchNo": "DLH230296",
+                "TotalCount": 66157
+            },
+            {
+                "BatchNo": "DLH230297",
+                "TotalCount": 57800
+            },
+            {
+                "BatchNo": "DLH230298",
+                "TotalCount": 57781
+            },
+            {
+                "BatchNo": "DLH230307",
+                "TotalCount": 58322
+            },
+            {
+                "BatchNo": "DLH230308",
+                "TotalCount": 66457
+            },
+            {
+                "BatchNo": "DLH230309",
+                "TotalCount": 58052
+            },
+            {
+                "BatchNo": "DLH230310",
+                "TotalCount": 41127
+            },
+            {
+                "BatchNo": "DLH230311",
+                "TotalCount": 66108
+            },
+            {
+                "BatchNo": "DLH230312",
+                "TotalCount": 57963
+            },
+            {
+                "BatchNo": "DLH230313",
+                "TotalCount": 57702
+            },
+            {
+                "BatchNo": "DLH230314",
+                "TotalCount": 66378
+            },
+            {
+                "BatchNo": "DLH230315",
+                "TotalCount": 57907
+            },
+            {
+                "BatchNo": "DLH230316",
+                "TotalCount": 58107
+            },
+            {
+                "BatchNo": "DLH230317",
+                "TotalCount": 66207
+            },
+            {
+                "BatchNo": "DLH230318",
+                "TotalCount": 57660
+            },
+            {
+                "BatchNo": "DLH230319",
+                "TotalCount": 57725
+            },
+            {
+                "BatchNo": "DLJ230327",
+                "TotalCount": 57658
+            },
+            {
+                "BatchNo": "DLJ230328",
+                "TotalCount": 57927
+            },
+            {
+                "BatchNo": "DLJ230332",
+                "TotalCount": 65966
+            },
+            {
+                "BatchNo": "DLJ230333",
+                "TotalCount": 65855
+            },
+            {
+                "BatchNo": "DLJ230334",
+                "TotalCount": 66268
+            },
+            {
+                "BatchNo": "DLJ230335",
+                "TotalCount": 66586
+            },
+            {
+                "BatchNo": "DLJ230336",
+                "TotalCount": 66583
+            },
+            {
+                "BatchNo": "DLJ230337",
+                "TotalCount": 66279
+            },
+            {
+                "BatchNo": "DLJ230338",
+                "TotalCount": 58454
+            },
+            {
+                "BatchNo": "DLJ230339",
+                "TotalCount": 58159
+            },
+            {
+                "BatchNo": "DLJ230340",
+                "TotalCount": 57804
+            },
+            {
+                "BatchNo": "DLJ230341",
+                "TotalCount": 66082
+            },
+            {
+                "BatchNo": "DLJ230342",
+                "TotalCount": 57875
+            },
+            {
+                "BatchNo": "DLJ230343",
+                "TotalCount": 57741
+            },
+            {
+                "BatchNo": "DLJ230344",
+                "TotalCount": 57731
+            },
+            {
+                "BatchNo": "DLJ230345",
+                "TotalCount": 57796
+            },
+            {
+                "BatchNo": "DLJ230346",
+                "TotalCount": 58000
+            },
+            {
+                "BatchNo": "DLK230347",
+                "TotalCount": 58076
+            },
+            {
+                "BatchNo": "DLK230348",
+                "TotalCount": 58100
+            },
+            {
+                "BatchNo": "DLK230352",
+                "TotalCount": 43183
+            },
+            {
+                "BatchNo": "DLK230353",
+                "TotalCount": 66106
+            },
+            {
+                "BatchNo": "DLK230354",
+                "TotalCount": 57929
+            },
+            {
+                "BatchNo": "DLK230355",
+                "TotalCount": 58000
+            },
+            {
+                "BatchNo": "DLK230356",
+                "TotalCount": 57876
+            },
+            {
+                "BatchNo": "DLK230357",
+                "TotalCount": 58050
+            },
+            {
+                "BatchNo": "DLK230364",
+                "TotalCount": 29356
+            },
+            {
+                "BatchNo": "DLK230365",
+                "TotalCount": 57677
+            },
+            {
+                "BatchNo": "DLK230366",
+                "TotalCount": 57805
+            },
+            {
+                "BatchNo": "DLK230367",
+                "TotalCount": 57960
+            },
+            {
+                "BatchNo": "DLK230368",
+                "TotalCount": 57775
+            },
+            {
+                "BatchNo": "DLK230369",
+                "TotalCount": 58259
+            },
+            {
+                "BatchNo": "DLK230370",
+                "TotalCount": 58259
+            },
+            {
+                "BatchNo": "DLK230371",
+                "TotalCount": 58328
+            },
+            {
+                "BatchNo": "DLK230372",
+                "TotalCount": 58503
+            },
+            {
+                "BatchNo": "DLK230373",
+                "TotalCount": 58494
+            },
+            {
+                "BatchNo": "DLK230374",
+                "TotalCount": 58482
+            },
+            {
+                "BatchNo": "DLK230375",
+                "TotalCount": 58538
+            },
+            {
+                "BatchNo": "DLK230376",
+                "TotalCount": 58538
+            },
+            {
+                "BatchNo": "DLK230377",
+                "TotalCount": 58533
+            },
+            {
+                "BatchNo": "DLK230378",
+                "TotalCount": 58550
+            },
+            {
+                "BatchNo": "DLK230379",
+                "TotalCount": 58330
+            },
+            {
+                "BatchNo": "DLK230380",
+                "TotalCount": 58311
+            },
+            {
+                "BatchNo": "DLK230381",
+                "TotalCount": 58310
+            },
+            {
+                "BatchNo": "DLK230382",
+                "TotalCount": 58312
+            },
+            {
+                "BatchNo": "DLK230383",
+                "TotalCount": 58244
+            },
+            {
+                "BatchNo": "DLK230384",
+                "TotalCount": 58235
+            },
+            {
+                "BatchNo": "DLK230385",
+                "TotalCount": 24833
+            },
+            {
+                "BatchNo": "DLK230393",
+                "TotalCount": 58253
+            },
+            {
+                "BatchNo": "DLK230394",
+                "TotalCount": 66429
+            },
+            {
+                "BatchNo": "DLK230395",
+                "TotalCount": 58102
+            },
+            {
+                "BatchNo": "DLK230396",
+                "TotalCount": 58298
+            },
+            {
+                "BatchNo": "DLK230397",
+                "TotalCount": 58350
+            },
+            {
+                "BatchNo": "DLK230398",
+                "TotalCount": 58357
+            },
+            {
+                "BatchNo": "DLK230399",
+                "TotalCount": 58354
+            },
+            {
+                "BatchNo": "DLK230400",
+                "TotalCount": 58194
+            },
+            {
+                "BatchNo": "DLK230401",
+                "TotalCount": 58190
+            },
+            {
+                "BatchNo": "DLK230402",
+                "TotalCount": 58182
+            },
+            {
+                "BatchNo": "DLK230404",
+                "TotalCount": 57877
+            },
+            {
+                "BatchNo": "DLK230405",
+                "TotalCount": 57887
+            },
+            {
+                "BatchNo": "DLK230406",
+                "TotalCount": 66293
+            },
+            {
+                "BatchNo": "DLK230409",
+                "TotalCount": 57878
+            },
+            {
+                "BatchNo": "DLK230410",
+                "TotalCount": 57975
+            },
+            {
+                "BatchNo": "DLK230411",
+                "TotalCount": 57950
+            },
+            {
+                "BatchNo": "DLK230412",
+                "TotalCount": 57935
+            },
+            {
+                "BatchNo": "DLK230413",
+                "TotalCount": 57947
+            },
+            {
+                "BatchNo": "DLL230414",
+                "TotalCount": 57930
+            },
+            {
+                "BatchNo": "DLL230415",
+                "TotalCount": 57731
+            },
+            {
+                "BatchNo": "DLL230416",
+                "TotalCount": 57705
+            },
+            {
+                "BatchNo": "DLL230417",
+                "TotalCount": 57700
+            },
+            {
+                "BatchNo": "DLL230418",
+                "TotalCount": 57426
+            },
+            {
+                "BatchNo": "DLL230419",
+                "TotalCount": 58260
+            },
+            {
+                "BatchNo": "DLL230420",
+                "TotalCount": 58225
+            },
+            {
+                "BatchNo": "DLL230421",
+                "TotalCount": 58260
+            },
+            {
+                "BatchNo": "DLL230422",
+                "TotalCount": 58179
+            },
+            {
+                "BatchNo": "DLL230423",
+                "TotalCount": 57724
+            },
+            {
+                "BatchNo": "DLL230424",
+                "TotalCount": 57715
+            },
+            {
+                "BatchNo": "DLL230425",
+                "TotalCount": 57786
+            },
+            {
+                "BatchNo": "DLL230426",
+                "TotalCount": 58185
+            },
+            {
+                "BatchNo": "DLL230427",
+                "TotalCount": 58132
+            },
+            {
+                "BatchNo": "DLL230428",
+                "TotalCount": 57924
+            },
+            {
+                "BatchNo": "DLL230429",
+                "TotalCount": 58127
+            },
+            {
+                "BatchNo": "DLL230430",
+                "TotalCount": 58087
+            },
+            {
+                "BatchNo": "DLL230437",
+                "TotalCount": 57780
+            },
+            {
+                "BatchNo": "DLL230438",
+                "TotalCount": 66111
+            },
+            {
+                "BatchNo": "DLL230439",
+                "TotalCount": 66187
+            },
+            {
+                "BatchNo": "DLL230440",
+                "TotalCount": 57833
+            },
+            {
+                "BatchNo": "DLL230441",
+                "TotalCount": 57755
+            },
+            {
+                "BatchNo": "DLL230442",
+                "TotalCount": 57793
+            },
+            {
+                "BatchNo": "DLL230443",
+                "TotalCount": 57855
+            },
+            {
+                "BatchNo": "DLL230444",
+                "TotalCount": 57830
+            },
+            {
+                "BatchNo": "DLL230445",
+                "TotalCount": 57700
+            },
+            {
+                "BatchNo": "DLL230446",
+                "TotalCount": 57703
+            },
+            {
+                "BatchNo": "DLL230447",
+                "TotalCount": 57955
+            },
+            {
+                "BatchNo": "DLL230448",
+                "TotalCount": 58019
+            },
+            {
+                "BatchNo": "DLL230449",
+                "TotalCount": 57731
+            },
+            {
+                "BatchNo": "DLL230450",
+                "TotalCount": 57761
+            },
+            {
+                "BatchNo": "DLL230451",
+                "TotalCount": 57750
+            },
+            {
+                "BatchNo": "DLL230452",
+                "TotalCount": 65984
+            },
+            {
+                "BatchNo": "DLL230453",
+                "TotalCount": 65900
+            },
+            {
+                "BatchNo": "DLL230454",
+                "TotalCount": 57836
+            },
+            {
+                "BatchNo": "DLL230456",
+                "TotalCount": 66392
+            },
+            {
+                "BatchNo": "DLL230458",
+                "TotalCount": 58029
+            },
+            {
+                "BatchNo": "DLL230459",
+                "TotalCount": 57946
+            },
+            {
+                "BatchNo": "DLL230460",
+                "TotalCount": 66232
+            },
+            {
+                "BatchNo": "DLL230461",
+                "TotalCount": 57935
+            },
+            {
+                "BatchNo": "DLL230462",
+                "TotalCount": 57863
+            },
+            {
+                "BatchNo": "DLL230463",
+                "TotalCount": 57826
+            },
+            {
+                "BatchNo": "DLL230464",
+                "TotalCount": 58157
+            },
+            {
+                "BatchNo": "DLL230465",
+                "TotalCount": 58253
+            },
+            {
+                "BatchNo": "DLL230466",
+                "TotalCount": 57983
+            },
+            {
+                "BatchNo": "DLL230467",
+                "TotalCount": 66026
+            },
+            {
+                "BatchNo": "DLL230468",
+                "TotalCount": 57752
+            },
+            {
+                "BatchNo": "DLL230469",
+                "TotalCount": 58089
+            },
+            {
+                "BatchNo": "DLL230470",
+                "TotalCount": 58261
+            },
+            {
+                "BatchNo": "DLL230471",
+                "TotalCount": 58309
+            },
+            {
+                "BatchNo": "DLM230472",
+                "TotalCount": 58462
+            },
+            {
+                "BatchNo": "DLM230473",
+                "TotalCount": 58474
+            },
+            {
+                "BatchNo": "DLM230474",
+                "TotalCount": 58267
+            },
+            {
+                "BatchNo": "DLM230475",
+                "TotalCount": 58250
+            },
+            {
+                "BatchNo": "DLM230476",
+                "TotalCount": 58184
+            },
+            {
+                "BatchNo": "DLM230477",
+                "TotalCount": 58119
+            },
+            {
+                "BatchNo": "DLM230478",
+                "TotalCount": 58262
+            },
+            {
+                "BatchNo": "DLM230479",
+                "TotalCount": 34207
+            },
+            {
+                "BatchNo": "DLM230480",
+                "TotalCount": 58015
+            },
+            {
+                "BatchNo": "DLM230481",
+                "TotalCount": 57966
+            },
+            {
+                "BatchNo": "DLM230482",
+                "TotalCount": 58552
+            },
+            {
+                "BatchNo": "DLM230483",
+                "TotalCount": 58582
+            },
+            {
+                "BatchNo": "DLM230484",
+                "TotalCount": 58567
+            },
+            {
+                "BatchNo": "DLM230485",
+                "TotalCount": 66705
+            },
+            {
+                "BatchNo": "DLM230486",
+                "TotalCount": 66679
+            },
+            {
+                "BatchNo": "DLM230487",
+                "TotalCount": 58219
+            },
+            {
+                "BatchNo": "DLM230488",
+                "TotalCount": 58408
+            },
+            {
+                "BatchNo": "DLM230489",
+                "TotalCount": 58509
+            },
+            {
+                "BatchNo": "DLM230490",
+                "TotalCount": 58477
+            },
+            {
+                "BatchNo": "DLM230491",
+                "TotalCount": 58495
+            },
+            {
+                "BatchNo": "DLM230493",
+                "TotalCount": 37545
+            },
+            {
+                "BatchNo": "DLM230494",
+                "TotalCount": 66859
+            },
+            {
+                "BatchNo": "DLM230498",
+                "TotalCount": 43066
+            },
+            {
+                "BatchNo": "DLG230179",
+                "TotalCount": 2724
+            },
+            {
+                "BatchNo": "DLG230180",
+                "TotalCount": 1136
+            },
+            {
+                "BatchNo": "DLG230181",
+                "TotalCount": 476
+            },
+            {
+                "BatchNo": "DLH230184",
+                "TotalCount": 18
+            },
+            {
+                "BatchNo": "DLH230185",
+                "TotalCount": 2312
+            },
+            {
+                "BatchNo": "DLH230186",
+                "TotalCount": 82
+            },
+            {
+                "BatchNo": "DLH230187",
+                "TotalCount": 2688
+            },
+            {
+                "BatchNo": "DLH230188",
+                "TotalCount": 108
+            },
+            {
+                "BatchNo": "DLH230283",
+                "TotalCount": 25074
+            },
+            {
+                "BatchNo": "DLH230284",
+                "TotalCount": 25100
+            },
+            {
+                "BatchNo": "DLH230285",
+                "TotalCount": 25232
+            },
+            {
+                "BatchNo": "DLH230286",
+                "TotalCount": 25127
+            },
+            {
+                "BatchNo": "DLH230287",
+                "TotalCount": 25136
+            },
+            {
+                "BatchNo": "DLH230288",
+                "TotalCount": 25125
+            },
+            {
+                "BatchNo": "DLH230292",
+                "TotalCount": 66855
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "BLG230323",
+                "TotalCount": 94865
+            },
+            {
+                "BatchNo": "BLG230324",
+                "TotalCount": 94212
+            },
+            {
+                "BatchNo": "BLG230325",
+                "TotalCount": 95042
+            },
+            {
+                "BatchNo": "BLG230326",
+                "TotalCount": 94062
+            },
+            {
+                "BatchNo": "BLG230327",
+                "TotalCount": 94828
+            },
+            {
+                "BatchNo": "BLG230328",
+                "TotalCount": 96614
+            },
+            {
+                "BatchNo": "BLG230329",
+                "TotalCount": 94570
+            },
+            {
+                "BatchNo": "BLG230330",
+                "TotalCount": 94598
+            },
+            {
+                "BatchNo": "BLG230331",
+                "TotalCount": 94658
+            },
+            {
+                "BatchNo": "BLG230332",
+                "TotalCount": 94450
+            },
+            {
+                "BatchNo": "BLG230333",
+                "TotalCount": 94856
+            },
+            {
+                "BatchNo": "BLG230334",
+                "TotalCount": 94162
+            },
+            {
+                "BatchNo": "BLH230350",
+                "TotalCount": 94547
+            },
+            {
+                "BatchNo": "BLH230351",
+                "TotalCount": 94816
+            },
+            {
+                "BatchNo": "BLH230352",
+                "TotalCount": 94531
+            },
+            {
+                "BatchNo": "BLH230353",
+                "TotalCount": 94651
+            },
+            {
+                "BatchNo": "BLH230354",
+                "TotalCount": 94245
+            },
+            {
+                "BatchNo": "BLH230360",
+                "TotalCount": 94854
+            },
+            {
+                "BatchNo": "BLH230361",
+                "TotalCount": 94744
+            },
+            {
+                "BatchNo": "BLH230362",
+                "TotalCount": 95155
+            },
+            {
+                "BatchNo": "BLH230363",
+                "TotalCount": 94885
+            },
+            {
+                "BatchNo": "BLH230364",
+                "TotalCount": 95162
+            },
+            {
+                "BatchNo": "BLH230365",
+                "TotalCount": 95023
+            },
+            {
+                "BatchNo": "BLH230366",
+                "TotalCount": 94744
+            },
+            {
+                "BatchNo": "BLH230367",
+                "TotalCount": 93469
+            },
+            {
+                "BatchNo": "BLH230368",
+                "TotalCount": 94679
+            },
+            {
+                "BatchNo": "BLH230369",
+                "TotalCount": 94968
+            },
+            {
+                "BatchNo": "BLH230370",
+                "TotalCount": 94860
+            },
+            {
+                "BatchNo": "BLH230371",
+                "TotalCount": 94159
+            },
+            {
+                "BatchNo": "BLH230372",
+                "TotalCount": 94775
+            },
+            {
+                "BatchNo": "BLH230373",
+                "TotalCount": 95082
+            },
+            {
+                "BatchNo": "BLH230374",
+                "TotalCount": 96575
+            },
+            {
+                "BatchNo": "BLH230375",
+                "TotalCount": 94788
+            },
+            {
+                "BatchNo": "BLH230376",
+                "TotalCount": 98462
+            },
+            {
+                "BatchNo": "BLH230377",
+                "TotalCount": 95239
+            },
+            {
+                "BatchNo": "BLH230378",
+                "TotalCount": 95238
+            },
+            {
+                "BatchNo": "BLH230379",
+                "TotalCount": 95178
+            },
+            {
+                "BatchNo": "BLH230380",
+                "TotalCount": 94884
+            },
+            {
+                "BatchNo": "BLH230381",
+                "TotalCount": 95239
+            },
+            {
+                "BatchNo": "BLH230382",
+                "TotalCount": 94950
+            },
+            {
+                "BatchNo": "BLH230383",
+                "TotalCount": 94815
+            },
+            {
+                "BatchNo": "BLH230384",
+                "TotalCount": 94922
+            },
+            {
+                "BatchNo": "BLH230385",
+                "TotalCount": 94794
+            },
+            {
+                "BatchNo": "BLH230386",
+                "TotalCount": 94976
+            },
+            {
+                "BatchNo": "BLH230387",
+                "TotalCount": 94689
+            },
+            {
+                "BatchNo": "BLH230388",
+                "TotalCount": 94604
+            },
+            {
+                "BatchNo": "BLH230389",
+                "TotalCount": 94669
+            },
+            {
+                "BatchNo": "BLH230390",
+                "TotalCount": 94754
+            },
+            {
+                "BatchNo": "BLH230391",
+                "TotalCount": 94621
+            },
+            {
+                "BatchNo": "BLH230392",
+                "TotalCount": 95019
+            },
+            {
+                "BatchNo": "BLH230393",
+                "TotalCount": 95161
+            },
+            {
+                "BatchNo": "BLH230394",
+                "TotalCount": 95230
+            },
+            {
+                "BatchNo": "BLH230395",
+                "TotalCount": 94986
+            },
+            {
+                "BatchNo": "BLH230396",
+                "TotalCount": 95670
+            },
+            {
+                "BatchNo": "BLH230397",
+                "TotalCount": 94917
+            },
+            {
+                "BatchNo": "BLH230398",
+                "TotalCount": 95106
+            },
+            {
+                "BatchNo": "BLH230399",
+                "TotalCount": 95188
+            },
+            {
+                "BatchNo": "BLH230400",
+                "TotalCount": 94998
+            },
+            {
+                "BatchNo": "BLH230401",
+                "TotalCount": 95239
+            },
+            {
+                "BatchNo": "BLH230402",
+                "TotalCount": 94772
+            },
+            {
+                "BatchNo": "BLH230403",
+                "TotalCount": 94874
+            },
+            {
+                "BatchNo": "BLH230404",
+                "TotalCount": 95629
+            },
+            {
+                "BatchNo": "BLH230405",
+                "TotalCount": 94612
+            },
+            {
+                "BatchNo": "BLJ230406",
+                "TotalCount": 94495
+            },
+            {
+                "BatchNo": "BLJ230407",
+                "TotalCount": 95755
+            },
+            {
+                "BatchNo": "BLJ230408",
+                "TotalCount": 94608
+            },
+            {
+                "BatchNo": "BLJ230409",
+                "TotalCount": 94512
+            },
+            {
+                "BatchNo": "BLJ230410",
+                "TotalCount": 95546
+            },
+            {
+                "BatchNo": "BLJ230411",
+                "TotalCount": 96433
+            },
+            {
+                "BatchNo": "BLJ230412",
+                "TotalCount": 95158
+            },
+            {
+                "BatchNo": "BLJ230413",
+                "TotalCount": 95438
+            },
+            {
+                "BatchNo": "BLJ230414",
+                "TotalCount": 96669
+            },
+            {
+                "BatchNo": "BLJ230415",
+                "TotalCount": 95239
+            },
+            {
+                "BatchNo": "BLJ230416",
+                "TotalCount": 97131
+            },
+            {
+                "BatchNo": "BLJ230417",
+                "TotalCount": 94689
+            },
+            {
+                "BatchNo": "BLJ230418",
+                "TotalCount": 95061
+            },
+            {
+                "BatchNo": "BLJ230419",
+                "TotalCount": 94168
+            },
+            {
+                "BatchNo": "BLJ230420",
+                "TotalCount": 95239
+            },
+            {
+                "BatchNo": "BLJ230441",
+                "TotalCount": 95171
+            },
+            {
+                "BatchNo": "BLJ230442",
+                "TotalCount": 94716
+            },
+            {
+                "BatchNo": "BLJ230443",
+                "TotalCount": 95235
+            },
+            {
+                "BatchNo": "BLJ230444",
+                "TotalCount": 93979
+            },
+            {
+                "BatchNo": "BLJ230445",
+                "TotalCount": 94049
+            },
+            {
+                "BatchNo": "BLJ230446",
+                "TotalCount": 94379
+            },
+            {
+                "BatchNo": "BLJ230447",
+                "TotalCount": 94132
+            },
+            {
+                "BatchNo": "BLJ230448",
+                "TotalCount": 94506
+            },
+            {
+                "BatchNo": "BLJ230449",
+                "TotalCount": 94296
+            },
+            {
+                "BatchNo": "BLJ230450",
+                "TotalCount": 94935
+            },
+            {
+                "BatchNo": "BLJ230451",
+                "TotalCount": 94420
+            },
+            {
+                "BatchNo": "BLJ230452",
+                "TotalCount": 94464
+            },
+            {
+                "BatchNo": "BLJ230453",
+                "TotalCount": 94452
+            },
+            {
+                "BatchNo": "BLJ230454",
+                "TotalCount": 94453
+            },
+            {
+                "BatchNo": "BLJ230455",
+                "TotalCount": 94375
+            },
+            {
+                "BatchNo": "BLJ230456",
+                "TotalCount": 94521
+            },
+            {
+                "BatchNo": "BLK230479",
+                "TotalCount": 95046
+            },
+            {
+                "BatchNo": "BLK230480",
+                "TotalCount": 94765
+            },
+            {
+                "BatchNo": "BLK230481",
+                "TotalCount": 94618
+            },
+            {
+                "BatchNo": "BLK230482",
+                "TotalCount": 94452
+            },
+            {
+                "BatchNo": "BLK230483",
+                "TotalCount": 94386
+            },
+            {
+                "BatchNo": "BLK230484",
+                "TotalCount": 94447
+            },
+            {
+                "BatchNo": "BLK230485",
+                "TotalCount": 94469
+            },
+            {
+                "BatchNo": "BLK230486",
+                "TotalCount": 94023
+            },
+            {
+                "BatchNo": "BLK230487",
+                "TotalCount": 94405
+            },
+            {
+                "BatchNo": "BLK230488",
+                "TotalCount": 94382
+            },
+            {
+                "BatchNo": "BLK230489",
+                "TotalCount": 25140
+            },
+            {
+                "BatchNo": "BLK230490",
+                "TotalCount": 94379
+            },
+            {
+                "BatchNo": "BLK230491",
+                "TotalCount": 94428
+            },
+            {
+                "BatchNo": "BLK230492",
+                "TotalCount": 94600
+            },
+            {
+                "BatchNo": "BLK230493",
+                "TotalCount": 94496
+            },
+            {
+                "BatchNo": "BLK230494",
+                "TotalCount": 94454
+            },
+            {
+                "BatchNo": "BLK230495",
+                "TotalCount": 94402
+            },
+            {
+                "BatchNo": "BLK230496",
+                "TotalCount": 94557
+            },
+            {
+                "BatchNo": "BLK230497",
+                "TotalCount": 94420
+            },
+            {
+                "BatchNo": "BLK230498",
+                "TotalCount": 96033
+            },
+            {
+                "BatchNo": "BLK230499",
+                "TotalCount": 94333
+            },
+            {
+                "BatchNo": "BLK230500",
+                "TotalCount": 94535
+            },
+            {
+                "BatchNo": "BLK230501",
+                "TotalCount": 94268
+            },
+            {
+                "BatchNo": "BLL230502",
+                "TotalCount": 94285
+            },
+            {
+                "BatchNo": "BLL230503",
+                "TotalCount": 95057
+            },
+            {
+                "BatchNo": "BLL230504",
+                "TotalCount": 94130
+            },
+            {
+                "BatchNo": "BLL230505",
+                "TotalCount": 94452
+            },
+            {
+                "BatchNo": "BLL230506",
+                "TotalCount": 94488
+            },
+            {
+                "BatchNo": "BLL230507",
+                "TotalCount": 94315
+            },
+            {
+                "BatchNo": "BLL230508",
+                "TotalCount": 93897
+            },
+            {
+                "BatchNo": "BPD231233",
+                "TotalCount": 1015
+            },
+            {
+                "BatchNo": "BPE231408",
+                "TotalCount": 9311
+            },
+            {
+                "BatchNo": "BPG231594",
+                "TotalCount": 2491
+            },
+            {
+                "BatchNo": "BPG231597",
+                "TotalCount": 1882
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "BPH232553",
+                "TotalCount": 60519
+            },
+            {
+                "BatchNo": "CDSX234",
+                "TotalCount": 131352
+            },
+            {
+                "BatchNo": "BPG232268",
+                "TotalCount": 26002
+            },
+            {
+                "BatchNo": "BPG232276",
+                "TotalCount": 64121
+            },
+            {
+                "BatchNo": "BPG232351",
+                "TotalCount": 62998
+            },
+            {
+                "BatchNo": "BPG232386",
+                "TotalCount": 63206
+            },
+            {
+                "BatchNo": "BPG232395",
+                "TotalCount": 62703
+            },
+            {
+                "BatchNo": "BPG232400",
+                "TotalCount": 61718
+            },
+            {
+                "BatchNo": "BPG232403",
+                "TotalCount": 62103
+            },
+            {
+                "BatchNo": "BPG232406",
+                "TotalCount": 62259
+            },
+            {
+                "BatchNo": "BPH232496",
+                "TotalCount": 62835
+            },
+            {
+                "BatchNo": "BPH232504",
+                "TotalCount": 62085
+            },
+            {
+                "BatchNo": "BPH232505",
+                "TotalCount": 62332
+            },
+            {
+                "BatchNo": "BPH232521",
+                "TotalCount": 60846
+            },
+            {
+                "BatchNo": "BPH232553",
+                "TotalCount": 60519
+            },
+            {
+                "BatchNo": "BPH232579",
+                "TotalCount": 62046
+            },
+            {
+                "BatchNo": "BPH232620",
+                "TotalCount": 63185
+            },
+            {
+                "BatchNo": "BPH232658",
+                "TotalCount": 62151
+            },
+            {
+                "BatchNo": "BPH232659",
+                "TotalCount": 61840
+            },
+            {
+                "BatchNo": "BPH232736",
+                "TotalCount": 61205
+            },
+            {
+                "BatchNo": "BPH232737",
+                "TotalCount": 68545
+            },
+            {
+                "BatchNo": "BPH232764",
+                "TotalCount": 61512
+            },
+            {
+                "BatchNo": "BPH232765",
+                "TotalCount": 60898
+            },
+            {
+                "BatchNo": "BPH232780",
+                "TotalCount": 61215
+            },
+            {
+                "BatchNo": "BPH232781",
+                "TotalCount": 60921
+            },
+            {
+                "BatchNo": "BPJ232809",
+                "TotalCount": 61352
+            },
+            {
+                "BatchNo": "BPJ232810",
+                "TotalCount": 62732
+            },
+            {
+                "BatchNo": "BPJ232890",
+                "TotalCount": 61910
+            },
+            {
+                "BatchNo": "BPJ232891",
+                "TotalCount": 61268
+            },
+            {
+                "BatchNo": "BPJ232965",
+                "TotalCount": 60665
+            },
+            {
+                "BatchNo": "BPJ232966",
+                "TotalCount": 62381
+            },
+            {
+                "BatchNo": "BPJ232977",
+                "TotalCount": 31764
+            },
+            {
+                "BatchNo": "BPJ233028",
+                "TotalCount": 62009
+            },
+            {
+                "BatchNo": "BPJ233029",
+                "TotalCount": 62465
+            },
+            {
+                "BatchNo": "BPJ233045",
+                "TotalCount": 57465
+            },
+            {
+                "BatchNo": "BPJ233046",
+                "TotalCount": 61416
+            },
+            {
+                "BatchNo": "BPJ233067",
+                "TotalCount": 61207
+            },
+            {
+                "BatchNo": "BPJ233085",
+                "TotalCount": 60652
+            },
+            {
+                "BatchNo": "BPJ233086",
+                "TotalCount": 60746
+            },
+            {
+                "BatchNo": "BPJ233119",
+                "TotalCount": 60927
+            },
+            {
+                "BatchNo": "BPJ233120",
+                "TotalCount": 60785
+            },
+            {
+                "BatchNo": "BPK233204",
+                "TotalCount": 61026
+            },
+            {
+                "BatchNo": "BPK233205",
+                "TotalCount": 61569
+            },
+            {
+                "BatchNo": "BPK233364",
+                "TotalCount": 61872
+            },
+            {
+                "BatchNo": "BPL233635",
+                "TotalCount": 17024
+            },
+            {
+                "BatchNo": "BPL233653",
+                "TotalCount": 1291
+            },
+            {
+                "BatchNo": "BPL233655",
+                "TotalCount": 968
+            },
+            {
+                "BatchNo": "BPL233660",
+                "TotalCount": 60487
+            },
+            {
+                "BatchNo": "BPL233661",
+                "TotalCount": 60776
+            },
+            {
+                "BatchNo": "BPL233674",
+                "TotalCount": 61335
+            },
+            {
+                "BatchNo": "BPL233675",
+                "TotalCount": 61728
+            },
+            {
+                "BatchNo": "BPL233696",
+                "TotalCount": 62460
+            },
+            {
+                "BatchNo": "BPL233697",
+                "TotalCount": 61120
+            },
+            {
+                "BatchNo": "BPL233714",
+                "TotalCount": 61325
+            },
+            {
+                "BatchNo": "BPL233715",
+                "TotalCount": 61709
+            },
+            {
+                "BatchNo": "BPL233738",
+                "TotalCount": 61023
+            },
+            {
+                "BatchNo": "BPL233739",
+                "TotalCount": 61394
+            },
+            {
+                "BatchNo": "BPL233860",
+                "TotalCount": 63022
+            },
+            {
+                "BatchNo": "BPL233861",
+                "TotalCount": 63052
+            },
+            {
+                "BatchNo": "BPL233870",
+                "TotalCount": 72927
+            },
+            {
+                "BatchNo": "BPL233871",
+                "TotalCount": 61726
+            },
+            {
+                "BatchNo": "BPL233890",
+                "TotalCount": 62346
+            },
+            {
+                "BatchNo": "BPL233891",
+                "TotalCount": 62050
+            },
+            {
+                "BatchNo": "BPL233898",
+                "TotalCount": 61210
+            },
+            {
+                "BatchNo": "BPL233899",
+                "TotalCount": 61260
+            },
+            {
+                "BatchNo": "BPL233919",
+                "TotalCount": 61870
+            },
+            {
+                "BatchNo": "BPL233963",
+                "TotalCount": 61550
+            },
+            {
+                "BatchNo": "BPL233977",
+                "TotalCount": 62316
+            },
+            {
+                "BatchNo": "BPL233989",
+                "TotalCount": 61923
+            },
+            {
+                "BatchNo": "BPL233990",
+                "TotalCount": 62626
+            },
+            {
+                "BatchNo": "BPE231408",
+                "TotalCount": 9311
+            },
+            {
+                "BatchNo": "BPG231593",
+                "TotalCount": 782
+            },
+            {
+                "BatchNo": "BPG231600",
+                "TotalCount": 1559
+            },
+            {
+                "BatchNo": "BPG231603",
+                "TotalCount": 252
+            },
+            {
+                "BatchNo": "BPG231619",
+                "TotalCount": 144
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "BPH232669",
+                "TotalCount": 39903
+            },
+            {
+                "BatchNo": "CDSX234",
+                "TotalCount": 223235
+            },
+            {
+                "BatchNo": "BPH232480",
+                "TotalCount": 25426
+            },
+            {
+                "BatchNo": "BPH232481",
+                "TotalCount": 24819
+            },
+            {
+                "BatchNo": "BPH232512",
+                "TotalCount": 41266
+            },
+            {
+                "BatchNo": "BPH232513",
+                "TotalCount": 41266
+            },
+            {
+                "BatchNo": "BPH232563",
+                "TotalCount": 32745
+            },
+            {
+                "BatchNo": "BPH232572",
+                "TotalCount": 42423
+            },
+            {
+                "BatchNo": "BPH232573",
+                "TotalCount": 41275
+            },
+            {
+                "BatchNo": "BPH232574",
+                "TotalCount": 41281
+            },
+            {
+                "BatchNo": "BPH232575",
+                "TotalCount": 24629
+            },
+            {
+                "BatchNo": "BPH232583",
+                "TotalCount": 41325
+            },
+            {
+                "BatchNo": "BPH232584",
+                "TotalCount": 41083
+            },
+            {
+                "BatchNo": "BPH232585",
+                "TotalCount": 41329
+            },
+            {
+                "BatchNo": "BPH232586",
+                "TotalCount": 24517
+            },
+            {
+                "BatchNo": "BPH232601",
+                "TotalCount": 40925
+            },
+            {
+                "BatchNo": "BPH232603",
+                "TotalCount": 40149
+            },
+            {
+                "BatchNo": "BPH232604",
+                "TotalCount": 23832
+            },
+            {
+                "BatchNo": "BPH232667",
+                "TotalCount": 35597
+            },
+            {
+                "BatchNo": "BPH232669",
+                "TotalCount": 39903
+            },
+            {
+                "BatchNo": "BPH232683",
+                "TotalCount": 38945
+            },
+            {
+                "BatchNo": "BPJ232830",
+                "TotalCount": 40430
+            },
+            {
+                "BatchNo": "BPJ232839",
+                "TotalCount": 41074
+            },
+            {
+                "BatchNo": "BPJ232840",
+                "TotalCount": 40820
+            },
+            {
+                "BatchNo": "BPJ232841",
+                "TotalCount": 24823
+            },
+            {
+                "BatchNo": "BPJ232842",
+                "TotalCount": 39474
+            },
+            {
+                "BatchNo": "BPJ232855",
+                "TotalCount": 41197
+            },
+            {
+                "BatchNo": "BPJ232856",
+                "TotalCount": 40962
+            },
+            {
+                "BatchNo": "BPJ232857",
+                "TotalCount": 41170
+            },
+            {
+                "BatchNo": "BPJ232874",
+                "TotalCount": 40795
+            },
+            {
+                "BatchNo": "BPJ232875",
+                "TotalCount": 40898
+            },
+            {
+                "BatchNo": "BPJ232876",
+                "TotalCount": 24458
+            },
+            {
+                "BatchNo": "BPJ232877",
+                "TotalCount": 40942
+            },
+            {
+                "BatchNo": "BPJ232896",
+                "TotalCount": 40574
+            },
+            {
+                "BatchNo": "BPJ232897",
+                "TotalCount": 40936
+            },
+            {
+                "BatchNo": "BPJ232898",
+                "TotalCount": 24313
+            },
+            {
+                "BatchNo": "BPJ232899",
+                "TotalCount": 40735
+            },
+            {
+                "BatchNo": "BPJ232912",
+                "TotalCount": 40276
+            },
+            {
+                "BatchNo": "BPJ232913",
+                "TotalCount": 40138
+            },
+            {
+                "BatchNo": "BPJ232914",
+                "TotalCount": 24006
+            },
+            {
+                "BatchNo": "BPJ232928",
+                "TotalCount": 40635
+            },
+            {
+                "BatchNo": "BPJ232929",
+                "TotalCount": 40647
+            },
+            {
+                "BatchNo": "BPJ232930",
+                "TotalCount": 40931
+            },
+            {
+                "BatchNo": "BPJ232931",
+                "TotalCount": 24621
+            },
+            {
+                "BatchNo": "BPJ233001",
+                "TotalCount": 40484
+            },
+            {
+                "BatchNo": "BPJ233002",
+                "TotalCount": 38658
+            },
+            {
+                "BatchNo": "BPJ233003",
+                "TotalCount": 40668
+            },
+            {
+                "BatchNo": "BPJ233004",
+                "TotalCount": 24504
+            },
+            {
+                "BatchNo": "BPJ233014",
+                "TotalCount": 40901
+            },
+            {
+                "BatchNo": "BPJ233015",
+                "TotalCount": 41413
+            },
+            {
+                "BatchNo": "BPJ233016",
+                "TotalCount": 41395
+            },
+            {
+                "BatchNo": "BPJ233017",
+                "TotalCount": 24684
+            },
+            {
+                "BatchNo": "BPJ233023",
+                "TotalCount": 40467
+            },
+            {
+                "BatchNo": "BPJ233024",
+                "TotalCount": 40709
+            },
+            {
+                "BatchNo": "BPJ233025",
+                "TotalCount": 41230
+            },
+            {
+                "BatchNo": "BPJ233026",
+                "TotalCount": 24370
+            },
+            {
+                "BatchNo": "BPJ233059",
+                "TotalCount": 24560
+            },
+            {
+                "BatchNo": "BPK233228",
+                "TotalCount": 40788
+            },
+            {
+                "BatchNo": "BPK233229",
+                "TotalCount": 40114
+            },
+            {
+                "BatchNo": "BPK233230",
+                "TotalCount": 40541
+            },
+            {
+                "BatchNo": "BPK233231",
+                "TotalCount": 24872
+            },
+            {
+                "BatchNo": "BPK233243",
+                "TotalCount": 40979
+            },
+            {
+                "BatchNo": "BPK233244",
+                "TotalCount": 41204
+            },
+            {
+                "BatchNo": "BPK233245",
+                "TotalCount": 41113
+            },
+            {
+                "BatchNo": "BPK233246",
+                "TotalCount": 24715
+            },
+            {
+                "BatchNo": "BPK233247",
+                "TotalCount": 41185
+            },
+            {
+                "BatchNo": "BPK233256",
+                "TotalCount": 40714
+            },
+            {
+                "BatchNo": "BPK233257",
+                "TotalCount": 41442
+            },
+            {
+                "BatchNo": "BPK233273",
+                "TotalCount": 41634
+            },
+            {
+                "BatchNo": "BPK233274",
+                "TotalCount": 41514
+            },
+            {
+                "BatchNo": "BPK233275",
+                "TotalCount": 41586
+            },
+            {
+                "BatchNo": "BPK233276",
+                "TotalCount": 24901
+            },
+            {
+                "BatchNo": "BPK233295",
+                "TotalCount": 40914
+            },
+            {
+                "BatchNo": "BPK233296",
+                "TotalCount": 41252
+            },
+            {
+                "BatchNo": "BPK233297",
+                "TotalCount": 41516
+            },
+            {
+                "BatchNo": "BPK233298",
+                "TotalCount": 24444
+            },
+            {
+                "BatchNo": "BPK233316",
+                "TotalCount": 41181
+            },
+            {
+                "BatchNo": "BPK233317",
+                "TotalCount": 40814
+            },
+            {
+                "BatchNo": "BPK233318",
+                "TotalCount": 40959
+            },
+            {
+                "BatchNo": "BPK233319",
+                "TotalCount": 24400
+            },
+            {
+                "BatchNo": "BPK233341",
+                "TotalCount": 41621
+            },
+            {
+                "BatchNo": "BPK233342",
+                "TotalCount": 41481
+            },
+            {
+                "BatchNo": "BPK233343",
+                "TotalCount": 41155
+            },
+            {
+                "BatchNo": "BPK233344",
+                "TotalCount": 24204
+            },
+            {
+                "BatchNo": "BPK233356",
+                "TotalCount": 41274
+            },
+            {
+                "BatchNo": "BPK233357",
+                "TotalCount": 40512
+            },
+            {
+                "BatchNo": "BPK233358",
+                "TotalCount": 40948
+            },
+            {
+                "BatchNo": "BPK233359",
+                "TotalCount": 24330
+            },
+            {
+                "BatchNo": "BPK233375",
+                "TotalCount": 40910
+            },
+            {
+                "BatchNo": "BPK233376",
+                "TotalCount": 41198
+            },
+            {
+                "BatchNo": "BPK233377",
+                "TotalCount": 41168
+            },
+            {
+                "BatchNo": "BPK233378",
+                "TotalCount": 24725
+            },
+            {
+                "BatchNo": "BPK233397",
+                "TotalCount": 40482
+            },
+            {
+                "BatchNo": "BPK233398",
+                "TotalCount": 40594
+            },
+            {
+                "BatchNo": "BPK233399",
+                "TotalCount": 23949
+            },
+            {
+                "BatchNo": "BPG231619",
+                "TotalCount": 144
+            },
+            {
+                "BatchNo": "BPG231601",
+                "TotalCount": 238
+            },
+            {
+                "BatchNo": "BPG231604",
+                "TotalCount": 650
+            },
+            {
+                "BatchNo": "BPG231615",
+                "TotalCount": 182
+            },
+            {
+                "BatchNo": "BPG231617",
+                "TotalCount": 345
+            },
+            {
+                "BatchNo": "BPG232456",
+                "TotalCount": 50155
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "BPH232623",
+                "TotalCount": 97756
+            },
+            {
+                "BatchNo": "BPH232718",
+                "TotalCount": 198273
+            },
+            {
+                "BatchNo": "CDSX234",
+                "TotalCount": 2260402
+            },
+            {
+                "BatchNo": "BPG232457",
+                "TotalCount": 50144
+            },
+            {
+                "BatchNo": "BPG232458",
+                "TotalCount": 49825
+            },
+            {
+                "BatchNo": "BPG232459",
+                "TotalCount": 48352
+            },
+            {
+                "BatchNo": "BPG232460",
+                "TotalCount": 49248
+            },
+            {
+                "BatchNo": "BPG232461",
+                "TotalCount": 51002
+            },
+            {
+                "BatchNo": "BPG232462",
+                "TotalCount": 47886
+            },
+            {
+                "BatchNo": "BPH232478",
+                "TotalCount": 49725
+            },
+            {
+                "BatchNo": "BPH232479",
+                "TotalCount": 49573
+            },
+            {
+                "BatchNo": "BPH232489",
+                "TotalCount": 49324
+            },
+            {
+                "BatchNo": "BPH232498",
+                "TotalCount": 50011
+            },
+            {
+                "BatchNo": "BPH232528",
+                "TotalCount": 847
+            },
+            {
+                "BatchNo": "BPH232622",
+                "TotalCount": 198171
+            },
+            {
+                "BatchNo": "BPH232623",
+                "TotalCount": 97756
+            },
+            {
+                "BatchNo": "BPH232650",
+                "TotalCount": 23626
+            },
+            {
+                "BatchNo": "BPH232652",
+                "TotalCount": 49576
+            },
+            {
+                "BatchNo": "BPH232673",
+                "TotalCount": 197439
+            },
+            {
+                "BatchNo": "BPH232679",
+                "TotalCount": 198371
+            },
+            {
+                "BatchNo": "BPH232705",
+                "TotalCount": 48852
+            },
+            {
+                "BatchNo": "BPH232715",
+                "TotalCount": 98359
+            },
+            {
+                "BatchNo": "BPH232716",
+                "TotalCount": 198197
+            },
+            {
+                "BatchNo": "BPH232718",
+                "TotalCount": 198273
+            },
+            {
+                "BatchNo": "BPH232728",
+                "TotalCount": 33331
+            },
+            {
+                "BatchNo": "BPH232773",
+                "TotalCount": 198396
+            },
+            {
+                "BatchNo": "BPH232774",
+                "TotalCount": 24580
+            },
+            {
+                "BatchNo": "BPH232775",
+                "TotalCount": 48456
+            },
+            {
+                "BatchNo": "BPH232782",
+                "TotalCount": 197667
+            },
+            {
+                "BatchNo": "BPH232783",
+                "TotalCount": 122326
+            },
+            {
+                "BatchNo": "BPJ232847",
+                "TotalCount": 33030
+            },
+            {
+                "BatchNo": "BPJ232859",
+                "TotalCount": 82510
+            },
+            {
+                "BatchNo": "BPJ232860",
+                "TotalCount": 82744
+            },
+            {
+                "BatchNo": "BPJ232861",
+                "TotalCount": 57522
+            },
+            {
+                "BatchNo": "BPJ232862",
+                "TotalCount": 33077
+            },
+            {
+                "BatchNo": "BPJ232869",
+                "TotalCount": 82715
+            },
+            {
+                "BatchNo": "BPJ232870",
+                "TotalCount": 83267
+            },
+            {
+                "BatchNo": "BPJ232871",
+                "TotalCount": 66269
+            },
+            {
+                "BatchNo": "BPJ232872",
+                "TotalCount": 64928
+            },
+            {
+                "BatchNo": "BPJ232893",
+                "TotalCount": 116323
+            },
+            {
+                "BatchNo": "BPJ232894",
+                "TotalCount": 82385
+            },
+            {
+                "BatchNo": "BPJ232895",
+                "TotalCount": 50138
+            },
+            {
+                "BatchNo": "BPJ232909",
+                "TotalCount": 115015
+            },
+            {
+                "BatchNo": "BPJ232910",
+                "TotalCount": 82271
+            },
+            {
+                "BatchNo": "BPJ232911",
+                "TotalCount": 49417
+            },
+            {
+                "BatchNo": "BPJ232926",
+                "TotalCount": 82824
+            },
+            {
+                "BatchNo": "BPJ232927",
+                "TotalCount": 82380
+            },
+            {
+                "BatchNo": "BPJ232936",
+                "TotalCount": 114960
+            },
+            {
+                "BatchNo": "BPJ232937",
+                "TotalCount": 49522
+            },
+            {
+                "BatchNo": "BPJ232938",
+                "TotalCount": 49255
+            },
+            {
+                "BatchNo": "BPJ232950",
+                "TotalCount": 116167
+            },
+            {
+                "BatchNo": "BPJ232951",
+                "TotalCount": 83003
+            },
+            {
+                "BatchNo": "BPJ232969",
+                "TotalCount": 115369
+            },
+            {
+                "BatchNo": "BPJ232970",
+                "TotalCount": 66074
+            },
+            {
+                "BatchNo": "BPJ232971",
+                "TotalCount": 67128
+            },
+            {
+                "BatchNo": "BPJ232978",
+                "TotalCount": 116179
+            },
+            {
+                "BatchNo": "BPJ232979",
+                "TotalCount": 83336
+            },
+            {
+                "BatchNo": "BPJ232980",
+                "TotalCount": 49895
+            },
+            {
+                "BatchNo": "BPJ232997",
+                "TotalCount": 124943
+            },
+            {
+                "BatchNo": "BPJ232998",
+                "TotalCount": 115132
+            },
+            {
+                "BatchNo": "BPJ232999",
+                "TotalCount": 83982
+            },
+            {
+                "BatchNo": "BPJ233000",
+                "TotalCount": 49792
+            },
+            {
+                "BatchNo": "BPJ233011",
+                "TotalCount": 116915
+            },
+            {
+                "BatchNo": "BPJ233012",
+                "TotalCount": 83340
+            },
+            {
+                "BatchNo": "BPJ233013",
+                "TotalCount": 24402
+            },
+            {
+                "BatchNo": "BPJ233019",
+                "TotalCount": 49723
+            },
+            {
+                "BatchNo": "BPJ233020",
+                "TotalCount": 49952
+            },
+            {
+                "BatchNo": "BPJ233022",
+                "TotalCount": 49826
+            },
+            {
+                "BatchNo": "BPJ233035",
+                "TotalCount": 149486
+            },
+            {
+                "BatchNo": "BPJ233036",
+                "TotalCount": 82434
+            },
+            {
+                "BatchNo": "BPJ233037",
+                "TotalCount": 66078
+            },
+            {
+                "BatchNo": "BPJ233047",
+                "TotalCount": 148991
+            },
+            {
+                "BatchNo": "BPJ233048",
+                "TotalCount": 66579
+            },
+            {
+                "BatchNo": "BPJ233049",
+                "TotalCount": 82594
+            },
+            {
+                "BatchNo": "BPJ233050",
+                "TotalCount": 65563
+            },
+            {
+                "BatchNo": "BPJ233060",
+                "TotalCount": 200137
+            },
+            {
+                "BatchNo": "BPJ233061",
+                "TotalCount": 49498
+            },
+            {
+                "BatchNo": "BPJ233079",
+                "TotalCount": 149033
+            },
+            {
+                "BatchNo": "BPJ233080",
+                "TotalCount": 49578
+            },
+            {
+                "BatchNo": "BPJ233081",
+                "TotalCount": 123500
+            },
+            {
+                "BatchNo": "BPJ233082",
+                "TotalCount": 24413
+            },
+            {
+                "BatchNo": "BPJ233091",
+                "TotalCount": 149227
+            },
+            {
+                "BatchNo": "BPJ233092",
+                "TotalCount": 98677
+            },
+            {
+                "BatchNo": "BPJ233093",
+                "TotalCount": 32767
+            },
+            {
+                "BatchNo": "BPJ233103",
+                "TotalCount": 198830
+            },
+            {
+                "BatchNo": "BPJ233104",
+                "TotalCount": 32943
+            },
+            {
+                "BatchNo": "BPJ233105",
+                "TotalCount": 74170
+            },
+            {
+                "BatchNo": "BPJ233111",
+                "TotalCount": 199444
+            },
+            {
+                "BatchNo": "BPJ233112",
+                "TotalCount": 49185
+            },
+            {
+                "BatchNo": "BPJ233113",
+                "TotalCount": 114742
+            },
+            {
+                "BatchNo": "BPJ233114",
+                "TotalCount": 32255
+            },
+            {
+                "BatchNo": "BPJ233123",
+                "TotalCount": 116126
+            },
+            {
+                "BatchNo": "BPJ233124",
+                "TotalCount": 32513
+            },
+            {
+                "BatchNo": "BPJ233125",
+                "TotalCount": 198159
+            },
+            {
+                "BatchNo": "BPJ233136",
+                "TotalCount": 181742
+            },
+            {
+                "BatchNo": "BPJ233137",
+                "TotalCount": 81495
+            },
+            {
+                "BatchNo": "BPJ233138",
+                "TotalCount": 32810
+            },
+            {
+                "BatchNo": "BPJ233139",
+                "TotalCount": 49576
+            },
+            {
+                "BatchNo": "BPJ233141",
+                "TotalCount": 116156
+            },
+            {
+                "BatchNo": "BPJ233142",
+                "TotalCount": 121852
+            },
+            {
+                "BatchNo": "BPJ233143",
+                "TotalCount": 120588
+            },
+            {
+                "BatchNo": "BPK233154",
+                "TotalCount": 98499
+            },
+            {
+                "BatchNo": "BPK233155",
+                "TotalCount": 49301
+            },
+            {
+                "BatchNo": "BPK233156",
+                "TotalCount": 199413
+            },
+            {
+                "BatchNo": "BPK233157",
+                "TotalCount": 49680
+            },
+            {
+                "BatchNo": "BPK233178",
+                "TotalCount": 198273
+            },
+            {
+                "BatchNo": "BPK233179",
+                "TotalCount": 49884
+            },
+            {
+                "BatchNo": "BPK233195",
+                "TotalCount": 198277
+            },
+            {
+                "BatchNo": "BPK233196",
+                "TotalCount": 49468
+            },
+            {
+                "BatchNo": "BPK233198",
+                "TotalCount": 90540
+            },
+            {
+                "BatchNo": "BPK233206",
+                "TotalCount": 198852
+            },
+            {
+                "BatchNo": "BPK233207",
+                "TotalCount": 49274
+            },
+            {
+                "BatchNo": "BPK233208",
+                "TotalCount": 123937
+            },
+            {
+                "BatchNo": "BPK233209",
+                "TotalCount": 25287
+            },
+            {
+                "BatchNo": "BPK233225",
+                "TotalCount": 198886
+            },
+            {
+                "BatchNo": "BPK233239",
+                "TotalCount": 198385
+            },
+            {
+                "BatchNo": "BPK233240",
+                "TotalCount": 49887
+            },
+            {
+                "BatchNo": "BPK233252",
+                "TotalCount": 199845
+            },
+            {
+                "BatchNo": "BPK233253",
+                "TotalCount": 33218
+            },
+            {
+                "BatchNo": "BPK233269",
+                "TotalCount": 195011
+            },
+            {
+                "BatchNo": "BPK233270",
+                "TotalCount": 49627
+            },
+            {
+                "BatchNo": "BPK233291",
+                "TotalCount": 200204
+            },
+            {
+                "BatchNo": "BPK233292",
+                "TotalCount": 49854
+            },
+            {
+                "BatchNo": "BPK233312",
+                "TotalCount": 198791
+            },
+            {
+                "BatchNo": "BPK233313",
+                "TotalCount": 49332
+            },
+            {
+                "BatchNo": "BPK233338",
+                "TotalCount": 198121
+            },
+            {
+                "BatchNo": "BPK233340",
+                "TotalCount": 49645
+            },
+            {
+                "BatchNo": "BPK233360",
+                "TotalCount": 198425
+            },
+            {
+                "BatchNo": "BPK233361",
+                "TotalCount": 49127
+            },
+            {
+                "BatchNo": "BPK233362",
+                "TotalCount": 124066
+            },
+            {
+                "BatchNo": "BPK233363",
+                "TotalCount": 24369
+            },
+            {
+                "BatchNo": "BPK233373",
+                "TotalCount": 198992
+            },
+            {
+                "BatchNo": "BPK233374",
+                "TotalCount": 49323
+            },
+            {
+                "BatchNo": "BPK233389",
+                "TotalCount": 131871
+            },
+            {
+                "BatchNo": "BPK233390",
+                "TotalCount": 115610
+            },
+            {
+                "BatchNo": "BPK233413",
+                "TotalCount": 199928
+            },
+            {
+                "BatchNo": "BPK233414",
+                "TotalCount": 49413
+            },
+            {
+                "BatchNo": "BPK233426",
+                "TotalCount": 196758
+            },
+            {
+                "BatchNo": "BPK233427",
+                "TotalCount": 49348
+            },
+            {
+                "BatchNo": "BPK233444",
+                "TotalCount": 199479
+            },
+            {
+                "BatchNo": "BPK233445",
+                "TotalCount": 32871
+            },
+            {
+                "BatchNo": "BPK233449",
+                "TotalCount": 198597
+            },
+            {
+                "BatchNo": "BPK233450",
+                "TotalCount": 49557
+            },
+            {
+                "BatchNo": "BPK233469",
+                "TotalCount": 198339
+            },
+            {
+                "BatchNo": "BPK233470",
+                "TotalCount": 49204
+            },
+            {
+                "BatchNo": "BPK233495",
+                "TotalCount": 12723
+            },
+            {
+                "BatchNo": "BPK233496",
+                "TotalCount": 66153
+            },
+            {
+                "BatchNo": "BPK233497",
+                "TotalCount": 198502
+            },
+            {
+                "BatchNo": "BPK233498",
+                "TotalCount": 49221
+            },
+            {
+                "BatchNo": "BPK233511",
+                "TotalCount": 198851
+            },
+            {
+                "BatchNo": "BPK233512",
+                "TotalCount": 49339
+            },
+            {
+                "BatchNo": "BPK233513",
+                "TotalCount": 83451
+            },
+            {
+                "BatchNo": "BPK233514",
+                "TotalCount": 99378
+            },
+            {
+                "BatchNo": "BPK233518",
+                "TotalCount": 49422
+            },
+            {
+                "BatchNo": "BPK233519",
+                "TotalCount": 197314
+            },
+            {
+                "BatchNo": "BPK233520",
+                "TotalCount": 49168
+            },
+            {
+                "BatchNo": "BPK233543",
+                "TotalCount": 190968
+            },
+            {
+                "BatchNo": "BPK233544",
+                "TotalCount": 48501
+            },
+            {
+                "BatchNo": "BPK233559",
+                "TotalCount": 197488
+            },
+            {
+                "BatchNo": "BPK233560",
+                "TotalCount": 49847
+            },
+            {
+                "BatchNo": "BPK233565",
+                "TotalCount": 112635
+            },
+            {
+                "BatchNo": "BPL233584",
+                "TotalCount": 76407
+            },
+            {
+                "BatchNo": "BPL233585",
+                "TotalCount": 79829
+            },
+            {
+                "BatchNo": "BPL233586",
+                "TotalCount": 84154
+            },
+            {
+                "BatchNo": "BPL233614",
+                "TotalCount": 82646
+            },
+            {
+                "BatchNo": "BPL233615",
+                "TotalCount": 82661
+            },
+            {
+                "BatchNo": "BPL233618",
+                "TotalCount": 82857
+            },
+            {
+                "BatchNo": "BPL233629",
+                "TotalCount": 66174
+            },
+            {
+                "BatchNo": "BPL233632",
+                "TotalCount": 49517
+            },
+            {
+                "BatchNo": "BPL233653",
+                "TotalCount": 6427
+            },
+            {
+                "BatchNo": "BPL233654",
+                "TotalCount": 1558
+            },
+            {
+                "BatchNo": "BPL233662",
+                "TotalCount": 116969
+            },
+            {
+                "BatchNo": "BPL233663",
+                "TotalCount": 84499
+            },
+            {
+                "BatchNo": "BPL233667",
+                "TotalCount": 115990
+            },
+            {
+                "BatchNo": "BPL233668",
+                "TotalCount": 82162
+            },
+            {
+                "BatchNo": "BPL233669",
+                "TotalCount": 49736
+            },
+            {
+                "BatchNo": "BPL233689",
+                "TotalCount": 83352
+            },
+            {
+                "BatchNo": "BPL233690",
+                "TotalCount": 83388
+            },
+            {
+                "BatchNo": "BPL233691",
+                "TotalCount": 83086
+            },
+            {
+                "BatchNo": "BPL233694",
+                "TotalCount": 2661
+            },
+            {
+                "BatchNo": "BPL233700",
+                "TotalCount": 90601
+            },
+            {
+                "BatchNo": "BPL233717",
+                "TotalCount": 82817
+            },
+            {
+                "BatchNo": "BPL233718",
+                "TotalCount": 81976
+            },
+            {
+                "BatchNo": "BPL233719",
+                "TotalCount": 49379
+            },
+            {
+                "BatchNo": "BPL233728",
+                "TotalCount": 83076
+            },
+            {
+                "BatchNo": "BPL233729",
+                "TotalCount": 116722
+            },
+            {
+                "BatchNo": "BPL233741",
+                "TotalCount": 73784
+            },
+            {
+                "BatchNo": "BPL233742",
+                "TotalCount": 75240
+            },
+            {
+                "BatchNo": "BPL233743",
+                "TotalCount": 82869
+            },
+            {
+                "BatchNo": "BPL233744",
+                "TotalCount": 65629
+            },
+            {
+                "BatchNo": "BPL233745",
+                "TotalCount": 49180
+            },
+            {
+                "BatchNo": "BPL233746",
+                "TotalCount": 82565
+            },
+            {
+                "BatchNo": "BPL233761",
+                "TotalCount": 115035
+            },
+            {
+                "BatchNo": "BPL233762",
+                "TotalCount": 115625
+            },
+            {
+                "BatchNo": "BPL233763",
+                "TotalCount": 32670
+            },
+            {
+                "BatchNo": "BPL233764",
+                "TotalCount": 32883
+            },
+            {
+                "BatchNo": "BPL233765",
+                "TotalCount": 82324
+            },
+            {
+                "BatchNo": "BPL233766",
+                "TotalCount": 32704
+            },
+            {
+                "BatchNo": "BPL233767",
+                "TotalCount": 82282
+            },
+            {
+                "BatchNo": "BPL233779",
+                "TotalCount": 116128
+            },
+            {
+                "BatchNo": "BPL233780",
+                "TotalCount": 49382
+            },
+            {
+                "BatchNo": "BPL233781",
+                "TotalCount": 115285
+            },
+            {
+                "BatchNo": "BPL233803",
+                "TotalCount": 32956
+            },
+            {
+                "BatchNo": "BPL233804",
+                "TotalCount": 66864
+            },
+            {
+                "BatchNo": "BPL233805",
+                "TotalCount": 82668
+            },
+            {
+                "BatchNo": "BPL233821",
+                "TotalCount": 49431
+            },
+            {
+                "BatchNo": "BPL233822",
+                "TotalCount": 200219
+            },
+            {
+                "BatchNo": "BPL233832",
+                "TotalCount": 49702
+            },
+            {
+                "BatchNo": "BPL233833",
+                "TotalCount": 198744
+            },
+            {
+                "BatchNo": "BPL233836",
+                "TotalCount": 114879
+            },
+            {
+                "BatchNo": "BPL233837",
+                "TotalCount": 33510
+            },
+            {
+                "BatchNo": "BPL233862",
+                "TotalCount": 49512
+            },
+            {
+                "BatchNo": "BPL233863",
+                "TotalCount": 124147
+            },
+            {
+                "BatchNo": "BPL233864",
+                "TotalCount": 25508
+            },
+            {
+                "BatchNo": "BPL233870",
+                "TotalCount": 233
+            },
+            {
+                "BatchNo": "BPL233881",
+                "TotalCount": 33026
+            },
+            {
+                "BatchNo": "PB16G113",
+                "TotalCount": 119
+            },
+            {
+                "BatchNo": "PB16G114",
+                "TotalCount": 69
+            },
+            {
+                "BatchNo": "PB16G116",
+                "TotalCount": 17
+            },
+            {
+                "BatchNo": "ABC123",
+                "TotalCount": 2
+            },
+            {
+                "BatchNo": "DCK230165",
+                "TotalCount": 83415
+            },
+            {
+                "BatchNo": "DCK230166",
+                "TotalCount": 83403
+            },
+            {
+                "BatchNo": "DCK230167",
+                "TotalCount": 41578
+            },
+            {
+                "BatchNo": "DCK230168",
+                "TotalCount": 125097
+            },
+            {
+                "BatchNo": "DCH230128",
+                "TotalCount": 67044
+            },
+            {
+                "BatchNo": "DCH230129",
+                "TotalCount": 57840
+            },
+            {
+                "BatchNo": "DCH230130",
+                "TotalCount": 66018
+            },
+            {
+                "BatchNo": "DCH230131",
+                "TotalCount": 57850
+            },
+            {
+                "BatchNo": "DCH230132",
+                "TotalCount": 107614
+            },
+            {
+                "BatchNo": "DCH230133",
+                "TotalCount": 82774
+            },
+            {
+                "BatchNo": "DCH230134",
+                "TotalCount": 41097
+            },
+            {
+                "BatchNo": "DCH230135",
+                "TotalCount": 123803
+            },
+            {
+                "BatchNo": "DCH230136",
+                "TotalCount": 82588
+            },
+            {
+                "BatchNo": "DCJ230137",
+                "TotalCount": 41351
+            },
+            {
+                "BatchNo": "DCJ230138",
+                "TotalCount": 82893
+            },
+            {
+                "BatchNo": "DCJ230139",
+                "TotalCount": 58090
+            },
+            {
+                "BatchNo": "DCJ230140",
+                "TotalCount": 66473
+            },
+            {
+                "BatchNo": "DCJ230141",
+                "TotalCount": 82816
+            },
+            {
+                "BatchNo": "DCJ230142",
+                "TotalCount": 125727
+            },
+            {
+                "BatchNo": "DCJ230143",
+                "TotalCount": 41820
+            },
+            {
+                "BatchNo": "DCJ230144",
+                "TotalCount": 83055
+            },
+            {
+                "BatchNo": "DCJ230145",
+                "TotalCount": 124177
+            },
+            {
+                "BatchNo": "DCJ230146",
+                "TotalCount": 42297
+            },
+            {
+                "BatchNo": "DCJ230147",
+                "TotalCount": 82801
+            },
+            {
+                "BatchNo": "DCJ230148",
+                "TotalCount": 41207
+            },
+            {
+                "BatchNo": "DCJ230149",
+                "TotalCount": 82525
+            },
+            {
+                "BatchNo": "DCJ230150",
+                "TotalCount": 82561
+            },
+            {
+                "BatchNo": "DCJ230151",
+                "TotalCount": 57632
+            },
+            {
+                "BatchNo": "DCJ230152",
+                "TotalCount": 57809
+            },
+            {
+                "BatchNo": "DCJ230153",
+                "TotalCount": 90604
+            },
+            {
+                "BatchNo": "DCJ230154",
+                "TotalCount": 107770
+            },
+            {
+                "BatchNo": "DCJ230155",
+                "TotalCount": 99413
+            },
+            {
+                "BatchNo": "DCJ230156",
+                "TotalCount": 108201
+            },
+            {
+                "BatchNo": "DCJ230157",
+                "TotalCount": 99005
+            },
+            {
+                "BatchNo": "DCJ230158",
+                "TotalCount": 98400
+            },
+            {
+                "BatchNo": "DCJ230159",
+                "TotalCount": 107309
+            },
+            {
+                "BatchNo": "DCJ230160",
+                "TotalCount": 99690
+            },
+            {
+                "BatchNo": "DCK230161",
+                "TotalCount": 107623
+            },
+            {
+                "BatchNo": "DCK230162",
+                "TotalCount": 124442
+            },
+            {
+                "BatchNo": "DCK230163",
+                "TotalCount": 82991
+            },
+            {
+                "BatchNo": "DCK230164",
+                "TotalCount": 41599
+            },
+            {
+                "BatchNo": "MPJ233568",
+                "TotalCount": 82799
+            },
+            {
+                "BatchNo": "MPJ233595",
+                "TotalCount": 74901
+            },
+            {
+                "BatchNo": "MPJ233613",
+                "TotalCount": 108133
+            },
+            {
+                "BatchNo": "MPJ233651",
+                "TotalCount": 99500
+            },
+            {
+                "BatchNo": "MPJ233694",
+                "TotalCount": 141288
+            },
+            {
+                "BatchNo": "MPJ233746",
+                "TotalCount": 66261
+            },
+            {
+                "BatchNo": "MPJ233747",
+                "TotalCount": 66710
+            },
+            {
+                "BatchNo": "MPJ233766",
+                "TotalCount": 83674
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "MPH231887",
+                "TotalCount": 62
+            },
+            {
+                "BatchNo": "MPH233100",
+                "TotalCount": 50217
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "BPG231615",
+                "TotalCount": 182
+            },
+            {
+                "BatchNo": "SPG230850",
+                "TotalCount": 2919
+            },
+            {
+                "BatchNo": "MPG232672",
+                "TotalCount": 1113
+            },
+            {
+                "BatchNo": "MPJ233675",
+                "TotalCount": 25608
+            },
+            {
+                "BatchNo": "MPJ233690",
+                "TotalCount": 72037
+            },
+            {
+                "BatchNo": "MPJ233692",
+                "TotalCount": 70804
+            },
+            {
+                "BatchNo": "MPK234079",
+                "TotalCount": 70763
+            },
+            {
+                "BatchNo": "MPK234089",
+                "TotalCount": 71663
+            },
+            {
+                "BatchNo": "MPK234121",
+                "TotalCount": 74431
+            },
+            {
+                "BatchNo": "MPK234133",
+                "TotalCount": 74358
+            },
+            {
+                "BatchNo": "MPK234159",
+                "TotalCount": 73104
+            },
+            {
+                "BatchNo": "MPL234581",
+                "TotalCount": 41500
+            },
+            {
+                "BatchNo": "MPL234582",
+                "TotalCount": 71866
+            },
+            {
+                "BatchNo": "MPL234601",
+                "TotalCount": 72114
+            },
+            {
+                "BatchNo": "MPL234685",
+                "TotalCount": 71277
+            },
+            {
+                "BatchNo": "MPL234686",
+                "TotalCount": 72305
+            },
+            {
+                "BatchNo": "MPL234712",
+                "TotalCount": 71716
+            },
+            {
+                "BatchNo": "MPM234755",
+                "TotalCount": 71090
+            },
+            {
+                "BatchNo": "MPM234757",
+                "TotalCount": 35868
+            },
+            {
+                "BatchNo": "MPG231876",
+                "TotalCount": 700
+            },
+            {
+                "BatchNo": "MPH231884",
+                "TotalCount": 106
+            },
+            {
+                "BatchNo": "MPH233095",
+                "TotalCount": 21324
+            },
+            {
+                "BatchNo": "MPH233161",
+                "TotalCount": 21522
+            },
+            {
+                "BatchNo": "MPH233162",
+                "TotalCount": 21640
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "123321",
+                "TotalCount": 10
+            },
+            {
+                "BatchNo": "SPG231304",
+                "TotalCount": 83538
+            },
+            {
+                "BatchNo": "SPH231475",
+                "TotalCount": 83537
+            },
+            {
+                "BatchNo": "SPH231476",
+                "TotalCount": 84215
+            },
+            {
+                "BatchNo": "SPJ231559",
+                "TotalCount": 83541
+            },
+            {
+                "BatchNo": "SPJ231560",
+                "TotalCount": 82643
+            },
+            {
+                "BatchNo": "SPJ231561",
+                "TotalCount": 81510
+            },
+            {
+                "BatchNo": "SPJ231562",
+                "TotalCount": 82004
+            },
+            {
+                "BatchNo": "SPJ231563",
+                "TotalCount": 81421
+            },
+            {
+                "BatchNo": "SPK231715",
+                "TotalCount": 82023
+            },
+            {
+                "BatchNo": "SPK231716",
+                "TotalCount": 82026
+            },
+            {
+                "BatchNo": "SPK231717",
+                "TotalCount": 81976
+            },
+            {
+                "BatchNo": "SPK231718",
+                "TotalCount": 81701
+            },
+            {
+                "BatchNo": "SPK231719",
+                "TotalCount": 82429
+            },
+            {
+                "BatchNo": "SPG231246",
+                "TotalCount": 84500
+            },
+            {
+                "BatchNo": "SPG231247",
+                "TotalCount": 84326
+            },
+            {
+                "BatchNo": "SPG231248",
+                "TotalCount": 85691
+            },
+            {
+                "BatchNo": "SPG231249",
+                "TotalCount": 89539
+            },
+            {
+                "BatchNo": "SPG231301",
+                "TotalCount": 84147
+            },
+            {
+                "BatchNo": "SPG231302",
+                "TotalCount": 81909
+            },
+            {
+                "BatchNo": "SPG231303",
+                "TotalCount": 83717
+            },
+            {
+                "BatchNo": "SPG231304",
+                "TotalCount": 83538
+            },
+            {
+                "BatchNo": "SPG231305",
+                "TotalCount": 84310
+            },
+            {
+                "BatchNo": "SPH231451",
+                "TotalCount": 82214
+            },
+            {
+                "BatchNo": "SPH231452",
+                "TotalCount": 83201
+            },
+            {
+                "BatchNo": "SPH231453",
+                "TotalCount": 84501
+            },
+            {
+                "BatchNo": "SPH231454",
+                "TotalCount": 83569
+            },
+            {
+                "BatchNo": "SPH231474",
+                "TotalCount": 83500
+            },
+            {
+                "BatchNo": "SPK231720",
+                "TotalCount": 80950
+            },
+            {
+                "BatchNo": "SPL231787",
+                "TotalCount": 669
+            },
+            {
+                "BatchNo": "SPL231788",
+                "TotalCount": 461
+            },
+            {
+                "BatchNo": "SPL231789",
+                "TotalCount": 83864
+            },
+            {
+                "BatchNo": "SPL231790",
+                "TotalCount": 23870
+            },
+            {
+                "BatchNo": "SPL231795",
+                "TotalCount": 48
+            },
+            {
+                "BatchNo": "SPL231806",
+                "TotalCount": 8
+            },
+            {
+                "BatchNo": "SPL231819",
+                "TotalCount": 130
+            },
+            {
+                "BatchNo": "SPH231474",
+                "TotalCount": 83500
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "SPG231226",
+                "TotalCount": 93661
+            },
+            {
+                "BatchNo": "SPG231267",
+                "TotalCount": 111865
+            },
+            {
+                "BatchNo": "SPG231268",
+                "TotalCount": 110445
+            },
+            {
+                "BatchNo": "SPG231313",
+                "TotalCount": 109785
+            },
+            {
+                "BatchNo": "SPG231314",
+                "TotalCount": 109478
+            },
+            {
+                "BatchNo": "SPG231315",
+                "TotalCount": 114735
+            },
+            {
+                "BatchNo": "SPG231316",
+                "TotalCount": 54897
+            },
+            {
+                "BatchNo": "SPG231317",
+                "TotalCount": 109360
+            },
+            {
+                "BatchNo": "SPH231394",
+                "TotalCount": 108030
+            },
+            {
+                "BatchNo": "SPH231395",
+                "TotalCount": 110497
+            },
+            {
+                "BatchNo": "SPH231396",
+                "TotalCount": 109674
+            },
+            {
+                "BatchNo": "SPH231397",
+                "TotalCount": 109920
+            },
+            {
+                "BatchNo": "SPH231398",
+                "TotalCount": 109415
+            },
+            {
+                "BatchNo": "SPJ231529",
+                "TotalCount": 109735
+            },
+            {
+                "BatchNo": "SPJ231530",
+                "TotalCount": 108614
+            },
+            {
+                "BatchNo": "SPJ231531",
+                "TotalCount": 107532
+            },
+            {
+                "BatchNo": "SPJ231532",
+                "TotalCount": 109930
+            },
+            {
+                "BatchNo": "SPJ231533",
+                "TotalCount": 109445
+            },
+            {
+                "BatchNo": "SPJ231534",
+                "TotalCount": 81288
+            },
+            {
+                "BatchNo": "SPJ231568",
+                "TotalCount": 107937
+            },
+            {
+                "BatchNo": "SPJ231569",
+                "TotalCount": 109158
+            },
+            {
+                "BatchNo": "SPJ231570",
+                "TotalCount": 108603
+            },
+            {
+                "BatchNo": "SPJ231604",
+                "TotalCount": 108080
+            },
+            {
+                "BatchNo": "SPJ231605",
+                "TotalCount": 108465
+            },
+            {
+                "BatchNo": "SPJ231606",
+                "TotalCount": 107696
+            },
+            {
+                "BatchNo": "SPJ231607",
+                "TotalCount": 108561
+            },
+            {
+                "BatchNo": "SPJ231608",
+                "TotalCount": 109449
+            },
+            {
+                "BatchNo": "SPJ231609",
+                "TotalCount": 109258
+            },
+            {
+                "BatchNo": "SPJ231610",
+                "TotalCount": 108414
+            },
+            {
+                "BatchNo": "SPJ231611",
+                "TotalCount": 109571
+            },
+            {
+                "BatchNo": "SPJ231612",
+                "TotalCount": 109150
+            },
+            {
+                "BatchNo": "SPJ231657",
+                "TotalCount": 107310
+            },
+            {
+                "BatchNo": "SPJ231658",
+                "TotalCount": 108847
+            },
+            {
+                "BatchNo": "SPJ231659",
+                "TotalCount": 109666
+            },
+            {
+                "BatchNo": "SPK231745",
+                "TotalCount": 34059
+            },
+            {
+                "BatchNo": "SPK231746",
+                "TotalCount": 107406
+            },
+            {
+                "BatchNo": "SPK231747",
+                "TotalCount": 108669
+            },
+            {
+                "BatchNo": "SPK231748",
+                "TotalCount": 108655
+            },
+            {
+                "BatchNo": "SPK231749",
+                "TotalCount": 108431
+            },
+            {
+                "BatchNo": "SPL231786",
+                "TotalCount": 109168
+            },
+            {
+                "BatchNo": "SPL231787",
+                "TotalCount": 107219
+            },
+            {
+                "BatchNo": "SPL231788",
+                "TotalCount": 107268
+            },
+            {
+                "BatchNo": "SPL231789",
+                "TotalCount": 245
+            },
+            {
+                "BatchNo": "SPL231806",
+                "TotalCount": 114125
+            },
+            {
+                "BatchNo": "SPL231807",
+                "TotalCount": 113495
+            },
+            {
+                "BatchNo": "SPL231808",
+                "TotalCount": 63375
+            },
+            {
+                "BatchNo": "SPH231398",
+                "TotalCount": 109415
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "BPJ232946",
+                "TotalCount": 18384
+            },
+            {
+                "BatchNo": "BPL233578",
+                "TotalCount": 54806
+            },
+            {
+                "BatchNo": "BPL233642",
+                "TotalCount": 54912
+            },
+            {
+                "BatchNo": "BPL233653",
+                "TotalCount": 46982
+            },
+            {
+                "BatchNo": "BPL233654",
+                "TotalCount": 54298
+            },
+            {
+                "BatchNo": "BPL233655",
+                "TotalCount": 54179
+            },
+            {
+                "BatchNo": "BPL233898",
+                "TotalCount": 485
+            },
+            {
+                "BatchNo": "AB0251043",
+                "TotalCount": 190
+            },
+            {
+                "BatchNo": "AB0251G013",
+                "TotalCount": 65
+            },
+            {
+                "BatchNo": "AB0251G043",
+                "TotalCount": 78
+            },
+            {
+                "BatchNo": "MPJ233371",
+                "TotalCount": 165578
+            },
+            {
+                "BatchNo": "MPJ233371",
+                "TotalCount": 165578
+            },
+            {
+                "BatchNo": "MPJ233386",
+                "TotalCount": 83387
+            },
+            {
+                "BatchNo": "MPJ233420",
+                "TotalCount": 83265
+            },
+            {
+                "BatchNo": "MPJ233422",
+                "TotalCount": 83401
+            },
+            {
+                "BatchNo": "MPJ233437",
+                "TotalCount": 125620
+            },
+            {
+                "BatchNo": "MPJ233457",
+                "TotalCount": 83265
+            },
+            {
+                "BatchNo": "MPJ233458",
+                "TotalCount": 171414
+            },
+            {
+                "BatchNo": "MPJ233515",
+                "TotalCount": 170185
+            },
+            {
+                "BatchNo": "MPJ233529",
+                "TotalCount": 170187
+            },
+            {
+                "BatchNo": "MPJ233530",
+                "TotalCount": 171025
+            },
+            {
+                "BatchNo": "MPJ233569",
+                "TotalCount": 171194
+            },
+            {
+                "BatchNo": "MPJ233596",
+                "TotalCount": 171174
+            },
+            {
+                "BatchNo": "MPJ233650",
+                "TotalCount": 171051
+            },
+            {
+                "BatchNo": "MPJ233674",
+                "TotalCount": 171165
+            },
+            {
+                "BatchNo": "MPJ233695",
+                "TotalCount": 171175
+            },
+            {
+                "BatchNo": "MPJ233748",
+                "TotalCount": 128122
+            },
+            {
+                "BatchNo": "MPJ233749",
+                "TotalCount": 85151
+            },
+            {
+                "BatchNo": "MPJ233794",
+                "TotalCount": 84234
+            },
+            {
+                "BatchNo": "MPJ233832",
+                "TotalCount": 169092
+            },
+            {
+                "BatchNo": "MPJ233842",
+                "TotalCount": 100153
+            },
+            {
+                "BatchNo": "MPK233867",
+                "TotalCount": 122354
+            },
+            {
+                "BatchNo": "MPK233868",
+                "TotalCount": 84104
+            },
+            {
+                "BatchNo": "MPK233890",
+                "TotalCount": 169646
+            },
+            {
+                "BatchNo": "MPK233986",
+                "TotalCount": 170208
+            },
+            {
+                "BatchNo": "MPK234036",
+                "TotalCount": 170206
+            },
+            {
+                "BatchNo": "MPK234037",
+                "TotalCount": 94210
+            },
+            {
+                "BatchNo": "MPK234090",
+                "TotalCount": 140480
+            },
+            {
+                "BatchNo": "MPK234091",
+                "TotalCount": 167679
+            },
+            {
+                "BatchNo": "MPK234130",
+                "TotalCount": 167660
+            },
+            {
+                "BatchNo": "MPK234131",
+                "TotalCount": 125848
+            },
+            {
+                "BatchNo": "MPK234132",
+                "TotalCount": 125965
+            },
+            {
+                "BatchNo": "MPK234175",
+                "TotalCount": 167819
+            },
+            {
+                "BatchNo": "MPK234176",
+                "TotalCount": 168128
+            },
+            {
+                "BatchNo": "MPK234213",
+                "TotalCount": 167990
+            },
+            {
+                "BatchNo": "MPK234248",
+                "TotalCount": 168011
+            },
+            {
+                "BatchNo": "MPK234259",
+                "TotalCount": 125873
+            },
+            {
+                "BatchNo": "MPK234260",
+                "TotalCount": 135980
+            },
+            {
+                "BatchNo": "MPK234283",
+                "TotalCount": 126597
+            },
+            {
+                "BatchNo": "MPK234284",
+                "TotalCount": 127684
+            },
+            {
+                "BatchNo": "MPK234285",
+                "TotalCount": 170011
+            },
+            {
+                "BatchNo": "MPL234351",
+                "TotalCount": 170005
+            },
+            {
+                "BatchNo": "MPL234352",
+                "TotalCount": 170144
+            },
+            {
+                "BatchNo": "MPL234403",
+                "TotalCount": 127414
+            },
+            {
+                "BatchNo": "MPL234404",
+                "TotalCount": 127542
+            },
+            {
+                "BatchNo": "MPL234438",
+                "TotalCount": 168000
+            },
+            {
+                "BatchNo": "MPL234439",
+                "TotalCount": 126636
+            },
+            {
+                "BatchNo": "MPL234480",
+                "TotalCount": 126751
+            },
+            {
+                "BatchNo": "MPL234498",
+                "TotalCount": 169061
+            },
+            {
+                "BatchNo": "MPL234499",
+                "TotalCount": 126755
+            },
+            {
+                "BatchNo": "MPL234527",
+                "TotalCount": 126852
+            },
+            {
+                "BatchNo": "MPL234528",
+                "TotalCount": 82978
+            },
+            {
+                "BatchNo": "MPL234562",
+                "TotalCount": 168009
+            },
+            {
+                "BatchNo": "MPL234583",
+                "TotalCount": 165043
+            },
+            {
+                "BatchNo": "MPL234584",
+                "TotalCount": 165953
+            },
+            {
+                "BatchNo": "MPL234604",
+                "TotalCount": 124204
+            },
+            {
+                "BatchNo": "MPL234641",
+                "TotalCount": 124480
+            },
+            {
+                "BatchNo": "MPL234661",
+                "TotalCount": 124585
+            },
+            {
+                "BatchNo": "MPL234662",
+                "TotalCount": 166110
+            },
+            {
+                "BatchNo": "MPL234689",
+                "TotalCount": 166009
+            },
+            {
+                "BatchNo": "MPL234690",
+                "TotalCount": 165924
+            },
+            {
+                "BatchNo": "MPL234718",
+                "TotalCount": 124686
+            },
+            {
+                "BatchNo": "MPL234719",
+                "TotalCount": 165785
+            },
+            {
+                "BatchNo": "MPM234759",
+                "TotalCount": 124677
+            },
+            {
+                "BatchNo": "MPM234761",
+                "TotalCount": 124642
+            },
+            {
+                "BatchNo": "MPM234767",
+                "TotalCount": 171181
+            },
+            {
+                "BatchNo": "MPM234821",
+                "TotalCount": 171252
+            },
+            {
+                "BatchNo": "MPM234865",
+                "TotalCount": 128633
+            },
+            {
+                "BatchNo": "MPM234866",
+                "TotalCount": 128572
+            },
+            {
+                "BatchNo": "MPM234892",
+                "TotalCount": 171399
+            },
+            {
+                "BatchNo": "MPG231882",
+                "TotalCount": 1384
+            },
+            {
+                "BatchNo": "MPG232928",
+                "TotalCount": 4767
+            },
+            {
+                "BatchNo": "MPH232954",
+                "TotalCount": 77762
+            },
+            {
+                "BatchNo": "MPH232962",
+                "TotalCount": 81953
+            },
+            {
+                "BatchNo": "MPH232965",
+                "TotalCount": 81323
+            },
+            {
+                "BatchNo": "MPH232966",
+                "TotalCount": 81490
+            },
+            {
+                "BatchNo": "MPH232988",
+                "TotalCount": 123166
+            },
+            {
+                "BatchNo": "MPH233000",
+                "TotalCount": 82580
+            },
+            {
+                "BatchNo": "MPH233001",
+                "TotalCount": 133710
+            },
+            {
+                "BatchNo": "MPH233038",
+                "TotalCount": 167759
+            },
+            {
+                "BatchNo": "MPH233051",
+                "TotalCount": 166680
+            },
+            {
+                "BatchNo": "MPH233073",
+                "TotalCount": 167098
+            },
+            {
+                "BatchNo": "MPH233074",
+                "TotalCount": 167005
+            },
+            {
+                "BatchNo": "MPH233166",
+                "TotalCount": 166316
+            },
+            {
+                "BatchNo": "MPH233167",
+                "TotalCount": 166749
+            },
+            {
+                "BatchNo": "MPH233229",
+                "TotalCount": 166261
+            },
+            {
+                "BatchNo": "MPH233230",
+                "TotalCount": 166578
+            },
+            {
+                "BatchNo": "MPH233275",
+                "TotalCount": 166669
+            },
+            {
+                "BatchNo": "MPH233276",
+                "TotalCount": 166708
+            },
+            {
+                "BatchNo": "MPH233302",
+                "TotalCount": 167024
+            },
+            {
+                "BatchNo": "MPH233303",
+                "TotalCount": 166605
+            },
+            {
+                "BatchNo": "MPH233326",
+                "TotalCount": 124963
+            },
+            {
+                "BatchNo": "MPH233352",
+                "TotalCount": 166620
+            },
+            {
+                "BatchNo": "MPH233353",
+                "TotalCount": 166711
+            },
+            {
+                "BatchNo": "MPJ233371",
+                "TotalCount": 165578
+            },
+            {
+                "BatchNo": "MPM234934",
+                "TotalCount": 128618
+            },
+            {
+                "BatchNo": "MPM234935",
+                "TotalCount": 128549
+            },
+            {
+                "BatchNo": "MPM234976",
+                "TotalCount": 118833
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "AP0251H223",
+                "TotalCount": 656
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "SPH231353",
+                "TotalCount": 104200
+            },
+            {
+                "BatchNo": "SPH231354",
+                "TotalCount": 87003
+            },
+            {
+                "BatchNo": "SPH231465",
+                "TotalCount": 173134
+            },
+            {
+                "BatchNo": "SPH231467",
+                "TotalCount": 172013
+            },
+            {
+                "BatchNo": "SPH231468",
+                "TotalCount": 165886
+            },
+            {
+                "BatchNo": "SPH231469",
+                "TotalCount": 171004
+            },
+            {
+                "BatchNo": "SPH231470",
+                "TotalCount": 59789
+            },
+            {
+                "BatchNo": "SPJ231543",
+                "TotalCount": 168587
+            },
+            {
+                "BatchNo": "SPJ231544",
+                "TotalCount": 166786
+            },
+            {
+                "BatchNo": "SPJ231545",
+                "TotalCount": 165935
+            },
+            {
+                "BatchNo": "SPJ231546",
+                "TotalCount": 165671
+            },
+            {
+                "BatchNo": "SPJ231547",
+                "TotalCount": 164513
+            },
+            {
+                "BatchNo": "SPJ231616",
+                "TotalCount": 163402
+            },
+            {
+                "BatchNo": "SPJ231617",
+                "TotalCount": 165328
+            },
+            {
+                "BatchNo": "SPJ231618",
+                "TotalCount": 167429
+            },
+            {
+                "BatchNo": "SPJ231619",
+                "TotalCount": 165651
+            },
+            {
+                "BatchNo": "SPJ231620",
+                "TotalCount": 163356
+            },
+            {
+                "BatchNo": "SPJ231621",
+                "TotalCount": 164728
+            },
+            {
+                "BatchNo": "SPL231816",
+                "TotalCount": 166432
+            },
+            {
+                "BatchNo": "SPG231269",
+                "TotalCount": 180870
+            },
+            {
+                "BatchNo": "SPH231351",
+                "TotalCount": 171064
+            },
+            {
+                "BatchNo": "SPH231352",
+                "TotalCount": 167913
+            },
+            {
+                "BatchNo": "SPK231720",
+                "TotalCount": 1459
+            },
+            {
+                "BatchNo": "SPL231817",
+                "TotalCount": 162900
+            },
+            {
+                "BatchNo": "SPL231818",
+                "TotalCount": 164326
+            },
+            {
+                "BatchNo": "SPL231819",
+                "TotalCount": 168638
+            },
+            {
+                "BatchNo": "SPL231820",
+                "TotalCount": 32232
+            },
+            {
+                "BatchNo": "BPJ232906",
+                "TotalCount": 150837
+            },
+            {
+                "BatchNo": "BPJ232916",
+                "TotalCount": 143198
+            },
+            {
+                "BatchNo": "BPJ232922",
+                "TotalCount": 138957
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "BPG231605",
+                "TotalCount": 4323
+            },
+            {
+                "BatchNo": "BPG231606",
+                "TotalCount": 45
+            },
+            {
+                "BatchNo": "BPH231626",
+                "TotalCount": 6754
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "SPH231348",
+                "TotalCount": 113814
+            },
+            {
+                "BatchNo": "SPL231790",
+                "TotalCount": 864
+            },
+            {
+                "BatchNo": "SPL231795",
+                "TotalCount": 111241
+            },
+            {
+                "BatchNo": "SPL231796",
+                "TotalCount": 111024
+            },
+            {
+                "BatchNo": "BPK233391",
+                "TotalCount": 23554
+            },
+            {
+                "BatchNo": "BPK233394",
+                "TotalCount": 23682
+            },
+            {
+                "BatchNo": "BPK233395",
+                "TotalCount": 21802
+            },
+            {
+                "BatchNo": "BPK233489",
+                "TotalCount": 21133
+            },
+            {
+                "BatchNo": "BPH232640",
+                "TotalCount": 23471
+            },
+            {
+                "BatchNo": "BPH232643",
+                "TotalCount": 20807
+            },
+            {
+                "BatchNo": "BPH232644",
+                "TotalCount": 20193
+            },
+            {
+                "BatchNo": "BPL233870",
+                "TotalCount": 39
+            },
+            {
+                "BatchNo": "PO2543",
+                "TotalCount": 43
+            },
+            {
+                "BatchNo": "BPG231609",
+                "TotalCount": 235
+            },
+            {
+                "BatchNo": "BPH231627",
+                "TotalCount": 1351
+            },
+            {
+                "BatchNo": "DLH230192",
+                "TotalCount": 6338
+            },
+            {
+                "BatchNo": "DLH230293",
+                "TotalCount": 66613
+            },
+            {
+                "BatchNo": "DLH230294",
+                "TotalCount": 66478
+            },
+            {
+                "BatchNo": "679845",
+                "TotalCount": 100
+            }
+        ]
+    },
+    {
+        "jsonTitle": "sp_GetCompanyNameProductNameRecords",
+        "JsonResult": [
+            {
+                "records": 15,
+                "CompanyName": "AEG/75/EW-Aarge Healthcraft",
+                "ProductName": "ARGEHEALTHCRAFT"
+            },
+            {
+                "records": 105,
+                "CompanyName": "MB/07/536-AQUA VITOE LABORATORIES",
+                "ProductName": "Trial product"
+            },
+            {
+                "records": 43,
+                "CompanyName": "MB/10/833-ARISTO Laboratories Private Limited",
+                "ProductName": "Amikacin Injection IP"
+            },
+            {
+                "records": 9298921,
+                "CompanyName": "DD/217-ARISTO Laboratories Private Limited",
+                "ProductName": "CEFTRIAXONE AND SULBACTAM FOR INJECTION IP"
+            },
+            {
+                "records": 11688950,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Amikacin Injection IP"
+            },
+            {
+                "records": 4197898,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Cefpodoxime Tablets IP 200 mg"
+            },
+            {
+                "records": 3679028,
+                "CompanyName": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Ceftriaxone & Tazobactam for Injection"
+            },
+            {
+                "records": 26252116,
+                "CompanyName": "L/21/2666/MB-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Ceftriaxone Injection IP"
+            },
+            {
+                "records": 2919,
+                "CompanyName": "M/737/2016-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Meganeuron OD +"
+            },
+            {
+                "records": 1113,
+                "CompanyName": "28/15/91-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Mero inj 500 Mg"
+            },
+            {
+                "records": 1105839,
+                "CompanyName": "28/15/91-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Meropenem Injection IP 1 g"
+            },
+            {
+                "records": 2618440,
+                "CompanyName": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules"
+            },
+            {
+                "records": 4716383,
+                "CompanyName": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Pantoprazole and Domperidone  Capsules"
+            },
+            {
+                "records": 284089,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Pantoprazole and Domperidone Capsules"
+            },
+            {
+                "records": 13665728,
+                "CompanyName": "L/17/1987/MB-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Pantoprazole for Injection BP 40 mg"
+            },
+            {
+                "records": 4414449,
+                "CompanyName": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Pantoprazole Gastro-resistant Tablets IP 40 mg"
+            },
+            {
+                "records": 493296,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "ProductName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP"
+            },
+            {
+                "records": 139429,
+                "CompanyName": "DD/217-Aristro Laboratories Private Limited",
+                "ProductName": "CEFTRIAXONE AND SULBACTAM FOR INJECTION IP"
+            },
+            {
+                "records": 100,
+                "CompanyName": "L//18/2176/MB-GMH ORGANICS ",
+                "ProductName": "MONOCEF 250 MG"
+            }
+        ]
+    },
+    {
+        "jsonTitle": "sp_getCompanyRecords",
+        "JsonResult": [
+            {
+                "records": 69264,
+                "companyName": "MNB/09/761-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 43,
+                "companyName": "MB/10/833-ARISTO Laboratories Private Limited"
+            },
+            {
+                "records": 105,
+                "companyName": "MB/07/536-AQUA VITOE LABORATORIES"
+            },
+            {
+                "records": 14366793,
+                "companyName": "M/736/2016-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 9071685,
+                "companyName": "DD/217-ARISTO Laboratories Private Limited"
+            },
+            {
+                "records": 39678045,
+                "companyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 207,
+                "companyName": "L/21/2666/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 333,
+                "companyName": "L/17/1987/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 3505980,
+                "companyName": "DD/L/826-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 11593343,
+                "companyName": "28/15/91-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 96752,
+                "companyName": "M/737/2016-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 43,
+                "companyName": "DD/L/826-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 227236,
+                "companyName": "DD/217-ARISTO Laboratories Private Limited"
+            },
+            {
+                "records": 3786272,
+                "companyName": "28/15/91-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 43,
+                "companyName": "L/18/2176/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 43,
+                "companyName": "L/21/2706/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 43,
+                "companyName": "L/21/2666/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 43,
+                "companyName": "L/17/1987/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 43,
+                "companyName": "L/21/2646/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 417,
+                "companyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 21928,
+                "companyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "records": 139429,
+                "companyName": "DD/217-Aristro Laboratories Private Limited"
+            },
+            {
+                "records": 100,
+                "companyName": "L//18/2176/MB-GMH ORGANICS "
+            },
+            {
+                "records": 15,
+                "companyName": "AEG/75/EW-Aarge Healthcraft"
+            },
+            {
+                "records": 656,
+                "companyName": "L/21/2646/MB-ARISTO Pharmaceuticals Private Limited"
+            }
+        ]
+    },
+    {
+        "jsonTitle": "sp_getUploadDateCompany",
+        "JsonResult": [
+            {
+                "monthName": "Dec-23",
+                "totalCount": 19109,
+                "CompanyName": "MNB/09/761-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 50155,
+                "CompanyName": "MNB/09/761-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 43,
+                "CompanyName": "MB/10/833-ARISTO Laboratories Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 105,
+                "CompanyName": "MB/07/536-AQUA VITOE LABORATORIES"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 956021,
+                "CompanyName": "M/736/2016-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 4256881,
+                "CompanyName": "M/736/2016-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 2249112,
+                "CompanyName": "M/736/2016-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 3951483,
+                "CompanyName": "M/736/2016-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 2953296,
+                "CompanyName": "M/736/2016-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 3165620,
+                "CompanyName": "DD/217-ARISTO Laboratories Private Limited"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 3729342,
+                "CompanyName": "DD/217-ARISTO Laboratories Private Limited"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 1216665,
+                "CompanyName": "DD/217-ARISTO Laboratories Private Limited"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 960058,
+                "CompanyName": "DD/217-ARISTO Laboratories Private Limited"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 262183,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 10008894,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 23620253,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 4279915,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 1506800,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 207,
+                "CompanyName": "L/21/2666/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 333,
+                "CompanyName": "L/17/1987/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 1988658,
+                "CompanyName": "DD/L/826-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 333493,
+                "CompanyName": "DD/L/826-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 1183829,
+                "CompanyName": "DD/L/826-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 1727730,
+                "CompanyName": "28/15/91-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 3837444,
+                "CompanyName": "28/15/91-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 3085767,
+                "CompanyName": "28/15/91-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 2942402,
+                "CompanyName": "28/15/91-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 93661,
+                "CompanyName": "M/737/2016-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 3091,
+                "CompanyName": "M/737/2016-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 43,
+                "CompanyName": "DD/L/826-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 150794,
+                "CompanyName": "DD/217-ARISTO Laboratories Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 9587,
+                "CompanyName": "DD/217-ARISTO Laboratories Private Limited"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 66855,
+                "CompanyName": "DD/217-ARISTO Laboratories Private Limited"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 2449277,
+                "CompanyName": "28/15/91-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 379494,
+                "CompanyName": "28/15/91-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 957501,
+                "CompanyName": "28/15/91-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 43,
+                "CompanyName": "L/18/2176/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 43,
+                "CompanyName": "L/21/2706/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 43,
+                "CompanyName": "L/21/2666/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 43,
+                "CompanyName": "L/17/1987/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 43,
+                "CompanyName": "L/21/2646/MB-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 417,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 21928,
+                "CompanyName": "MB/09/762-ARISTO Pharmaceuticals Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 6338,
+                "CompanyName": "DD/217-Aristro Laboratories Private Limited"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 133091,
+                "CompanyName": "DD/217-Aristro Laboratories Private Limited"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 100,
+                "CompanyName": "L//18/2176/MB-GMH ORGANICS "
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 15,
+                "CompanyName": "AEG/75/EW-Aarge Healthcraft"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 656,
+                "CompanyName": "L/21/2646/MB-ARISTO Pharmaceuticals Private Limited"
+            }
+        ]
+    },
+    {
+        "jsonTitle": "sp_plantCodeProductCount",
+        "JsonResult": [
+            {
+                "plantCode": "28/15/91-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 773588,
+                "productName": "Ceftriaxone Injection IP"
+            },
+            {
+                "plantCode": "28/15/91-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 1113,
+                "productName": "Mero inj 500 Mg"
+            },
+            {
+                "plantCode": "28/15/91-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 1105839,
+                "productName": "Meropenem Injection IP 1 g"
+            },
+            {
+                "plantCode": "28/15/91-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 13499075,
+                "productName": "Pantoprazole for Injection BP 40 mg"
+            },
+            {
+                "plantCode": "AEG/75/EW-Aarge Healthcraft",
+                "totalCount": 15,
+                "productName": "ARGEHEALTHCRAFT"
+            },
+            {
+                "plantCode": "DD/217-ARISTO Laboratories Private Limited",
+                "totalCount": 9438350,
+                "productName": "CEFTRIAXONE AND SULBACTAM FOR INJECTION IP"
+            },
+            {
+                "plantCode": "DD/L/826-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 3340445,
+                "productName": "CEFTRIAXONE INJECTION IP"
+            },
+            {
+                "plantCode": "DD/L/826-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 165578,
+                "productName": "Pantoprazole for Injection BP 40 mg"
+            },
+            {
+                "plantCode": "L//18/2176/MB-GMH ORGANICS ",
+                "totalCount": 100,
+                "productName": "MONOCEF 250 MG"
+            },
+            {
+                "plantCode": "L/17/1987/MB-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 376,
+                "productName": "Pantoprazole for Injection BP 40 mg"
+            },
+            {
+                "plantCode": "L/18/2176/MB-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 43,
+                "productName": "Ceftriaxone Injection IP"
+            },
+            {
+                "plantCode": "L/21/2646/MB-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 699,
+                "productName": "Pantoprazole for Injection BP 40 mg"
+            },
+            {
+                "plantCode": "L/21/2666/MB-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 250,
+                "productName": "Ceftriaxone Injection IP"
+            },
+            {
+                "plantCode": "L/21/2706/MB-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 43,
+                "productName": "Ceftriaxone Injection IP"
+            },
+            {
+                "plantCode": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 191871,
+                "productName": "Cefpodoxime Tablets IP 200 mg"
+            },
+            {
+                "plantCode": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 263138,
+                "productName": "Ceftriaxone & Tazobactam for Injection"
+            },
+            {
+                "plantCode": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 2556431,
+                "productName": "Ceftriaxone Injection IP"
+            },
+            {
+                "plantCode": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 2441236,
+                "productName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules"
+            },
+            {
+                "plantCode": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 4606925,
+                "productName": "Pantoprazole and Domperidone  Capsules"
+            },
+            {
+                "plantCode": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 3970249,
+                "productName": "Pantoprazole Gastro-resistant Tablets IP 40 mg"
+            },
+            {
+                "plantCode": "M/736/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 336943,
+                "productName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP"
+            },
+            {
+                "plantCode": "M/737/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 2919,
+                "productName": "Meganeuron OD +"
+            },
+            {
+                "plantCode": "M/737/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 93704,
+                "productName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules"
+            },
+            {
+                "plantCode": "M/737/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 43,
+                "productName": "Pantoprazole and Domperidone  Capsules"
+            },
+            {
+                "plantCode": "M/737/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 43,
+                "productName": "Pantoprazole Gastro-resistant Tablets IP 40 mg"
+            },
+            {
+                "plantCode": "M/737/2016-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 43,
+                "productName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP"
+            },
+            {
+                "plantCode": "MB/07/536-AQUA VITOE LABORATORIES",
+                "totalCount": 105,
+                "productName": "Trial product"
+            },
+            {
+                "plantCode": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 11688950,
+                "productName": "Amikacin Injection IP"
+            },
+            {
+                "plantCode": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 3991285,
+                "productName": "Cefpodoxime Tablets IP 200 mg"
+            },
+            {
+                "plantCode": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 3413110,
+                "productName": "Ceftriaxone & Tazobactam for Injection"
+            },
+            {
+                "plantCode": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 19529703,
+                "productName": "Ceftriaxone Injection IP"
+            },
+            {
+                "plantCode": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 83500,
+                "productName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules"
+            },
+            {
+                "plantCode": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 109415,
+                "productName": "Pantoprazole and Domperidone  Capsules"
+            },
+            {
+                "plantCode": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 284046,
+                "productName": "Pantoprazole and Domperidone Capsules"
+            },
+            {
+                "plantCode": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 444114,
+                "productName": "Pantoprazole Gastro-resistant Tablets IP 40 mg"
+            },
+            {
+                "plantCode": "MB/09/762-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 156267,
+                "productName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP"
+            },
+            {
+                "plantCode": "MB/10/833-ARISTO Laboratories Private Limited",
+                "totalCount": 43,
+                "productName": "Amikacin Injection IP"
+            },
+            {
+                "plantCode": "MNB/09/761-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 14742,
+                "productName": "Cefpodoxime Tablets IP 200 mg"
+            },
+            {
+                "plantCode": "MNB/09/761-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 2780,
+                "productName": "Ceftriaxone & Tazobactam for Injection"
+            },
+            {
+                "plantCode": "MNB/09/761-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 51613,
+                "productName": "Ceftriaxone Injection IP"
+            },
+            {
+                "plantCode": "MNB/09/761-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 43,
+                "productName": "Pantoprazole and Domperidone Capsules"
+            },
+            {
+                "plantCode": "MNB/09/761-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 43,
+                "productName": "Pantoprazole Gastro-resistant Tablets IP 40 mg"
+            },
+            {
+                "plantCode": "MNB/09/761-ARISTO Pharmaceuticals Private Limited",
+                "totalCount": 43,
+                "productName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP"
+            }
+        ]
+    },
+    {
+        "jsonTitle": "sp_getUploadDateRecords",
+        "JsonResult": [
+            {
+                "monthName": "Aug-23",
+                "TotalCount": 3911936
+            },
+            {
+                "monthName": "Dec-23",
+                "TotalCount": 21589537
+            },
+            {
+                "monthName": "Nov-23",
+                "TotalCount": 33769644
+            },
+            {
+                "monthName": "Oct-23",
+                "TotalCount": 12533830
+            },
+            {
+                "monthName": "Sep-23",
+                "TotalCount": 10753987
+            }
+        ]
+    },
+    {
+        "jsonTitle": "sp_getUploadDateProduct",
+        "JsonResult": [
+            {
+                "monthName": "Dec-23",
+                "totalCount": 9318411,
+                "ProductName": "Amikacin Injection IP"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 2275717,
+                "ProductName": "Amikacin Injection IP"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 94865,
+                "ProductName": "Amikacin Injection IP"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 15,
+                "ProductName": "ARGEHEALTHCRAFT"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 62703,
+                "ProductName": "Cefpodoxime Tablets IP 200 mg"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 663346,
+                "ProductName": "Cefpodoxime Tablets IP 200 mg"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 1004449,
+                "ProductName": "Cefpodoxime Tablets IP 200 mg"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 1385430,
+                "ProductName": "Cefpodoxime Tablets IP 200 mg"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 1081970,
+                "ProductName": "Cefpodoxime Tablets IP 200 mg"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 226159,
+                "ProductName": "Ceftriaxone & Tazobactam for Injection"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 2730231,
+                "ProductName": "Ceftriaxone & Tazobactam for Injection"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 722638,
+                "ProductName": "Ceftriaxone & Tazobactam for Injection"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 150794,
+                "ProductName": "CEFTRIAXONE AND SULBACTAM FOR INJECTION IP"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 3181545,
+                "ProductName": "CEFTRIAXONE AND SULBACTAM FOR INJECTION IP"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 3729342,
+                "ProductName": "CEFTRIAXONE AND SULBACTAM FOR INJECTION IP"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 1216665,
+                "ProductName": "CEFTRIAXONE AND SULBACTAM FOR INJECTION IP"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 1160004,
+                "ProductName": "CEFTRIAXONE AND SULBACTAM FOR INJECTION IP"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 249697,
+                "ProductName": "Ceftriaxone Injection IP"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 4259402,
+                "ProductName": "Ceftriaxone Injection IP"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 17310468,
+                "ProductName": "Ceftriaxone Injection IP"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 2526982,
+                "ProductName": "Ceftriaxone Injection IP"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 1905567,
+                "ProductName": "Ceftriaxone Injection IP"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 2919,
+                "ProductName": "Meganeuron OD +"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 1113,
+                "ProductName": "Mero inj 500 Mg"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 64486,
+                "ProductName": "Meropenem Injection IP 1 g"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 251828,
+                "ProductName": "Meropenem Injection IP 1 g"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 256757,
+                "ProductName": "Meropenem Injection IP 1 g"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 435123,
+                "ProductName": "Meropenem Injection IP 1 g"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 97645,
+                "ProductName": "Meropenem Injection IP 1 g"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 603773,
+                "ProductName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 273594,
+                "ProductName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 410155,
+                "ProductName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 327578,
+                "ProductName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 1003340,
+                "ProductName": "Methylcobalamin, Alpha Lipoic Acid and Vitamins Capsules"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 100,
+                "ProductName": "MONOCEF 250 MG"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 332095,
+                "ProductName": "Pantoprazole and Domperidone  Capsules"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 615700,
+                "ProductName": "Pantoprazole and Domperidone  Capsules"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 1011361,
+                "ProductName": "Pantoprazole and Domperidone  Capsules"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 1385925,
+                "ProductName": "Pantoprazole and Domperidone  Capsules"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 1371302,
+                "ProductName": "Pantoprazole and Domperidone  Capsules"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 174371,
+                "ProductName": "Pantoprazole and Domperidone Capsules"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 109718,
+                "ProductName": "Pantoprazole and Domperidone Capsules"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 2334574,
+                "ProductName": "Pantoprazole for Injection BP 40 mg"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 1855253,
+                "ProductName": "Pantoprazole for Injection BP 40 mg"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 3580687,
+                "ProductName": "Pantoprazole for Injection BP 40 mg"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 2566970,
+                "ProductName": "Pantoprazole for Injection BP 40 mg"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 3328244,
+                "ProductName": "Pantoprazole for Injection BP 40 mg"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 540763,
+                "ProductName": "Pantoprazole Gastro-resistant Tablets IP 40 mg"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 1260588,
+                "ProductName": "Pantoprazole Gastro-resistant Tablets IP 40 mg"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 1902048,
+                "ProductName": "Pantoprazole Gastro-resistant Tablets IP 40 mg"
+            },
+            {
+                "monthName": "Sep-23",
+                "totalCount": 711050,
+                "ProductName": "Pantoprazole Gastro-resistant Tablets IP 40 mg"
+            },
+            {
+                "monthName": "Aug-23",
+                "totalCount": 113814,
+                "ProductName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 224840,
+                "ProductName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP"
+            },
+            {
+                "monthName": "Nov-23",
+                "totalCount": 90171,
+                "ProductName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP"
+            },
+            {
+                "monthName": "Oct-23",
+                "totalCount": 64471,
+                "ProductName": "Pantoprazole Sodium Gastro-resistant and Domperidone Prolonged-release Capsules IP"
+            },
+            {
+                "monthName": "Dec-23",
+                "totalCount": 105,
+                "ProductName": "Trial product"
+            }
+        ]
+    },
+    {
+        "jsonTitle": "totalUploadedRecords",
+        "JsonResult": [
+            {
+                "lastUpdated": "18th Dec 2023",
+                "TotalRecords": "83M"
+            }
+        ]
+    },
+    {
+        "jsonTitle": "sp_batchAcceptReject",
+        "JsonResult": [
+            {
+                "batchNo": "123321",
+                "qaCount": 3,
+                "badCount": 2,
+                "goodCount": 932,
+                "decommissionCount": 8
+            },
+            {
+                "batchNo": "Test12313123",
+                "qaCount": 1,
+                "badCount": 8,
+                "goodCount": 157,
+                "decommissionCount": 5
+            },
+            {
+                "batchNo": "BN100",
+                "qaCount": 4,
+                "badCount": 5,
+                "goodCount": 382,
+                "decommissionCount": 1
+            },
+            {
+                "batchNo": "AB0251G043",
+                "qaCount": 4,
+                "badCount": 8,
+                "goodCount": 78,
+                "decommissionCount": 7
+            },
+            {
+                "batchNo": "AB0251043",
+                "qaCount": 3,
+                "badCount": 4,
+                "goodCount": 423,
+                "decommissionCount": 3
+            },
+            {
+                "batchNo": "MPK234284",
+                "qaCount": 2,
+                "badCount": 9,
+                "goodCount": 43,
+                "decommissionCount": 10
+            },
+            {
+                "batchNo": "SPJ231531",
+                "qaCount": 4,
+                "badCount": 6,
+                "goodCount": 796,
+                "decommissionCount": 3
+            },
+            {
+                "batchNo": "DLL230440",
+                "qaCount": 3,
+                "badCount": 9,
+                "goodCount": 544,
+                "decommissionCount": 7
+            },
+            {
+                "batchNo": "BPG231597",
+                "qaCount": 4,
+                "badCount": 7,
+                "goodCount": 424,
+                "decommissionCount": 10
+            },
+            {
+                "batchNo": "BPD231233",
+                "qaCount": 1,
+                "badCount": 1,
+                "goodCount": 352,
+                "decommissionCount": 1
+            },
+            {
+                "batchNo": "MPG232672",
+                "qaCount": 5,
+                "badCount": 3,
+                "goodCount": 131,
+                "decommissionCount": 8
+            },
+            {
+                "batchNo": "MPG231876",
+                "qaCount": 1,
+                "badCount": 3,
+                "goodCount": 86,
+                "decommissionCount": 10
+            },
+            {
+                "batchNo": "DLG230179",
+                "qaCount": 4,
+                "badCount": 5,
+                "goodCount": 119,
+                "decommissionCount": 8
+            },
+            {
+                "batchNo": "BPG231593",
+                "qaCount": 4,
+                "badCount": 5,
+                "goodCount": 597,
+                "decommissionCount": 5
+            },
+            {
+                "batchNo": "BPG231601",
+                "qaCount": 4,
+                "badCount": 2,
+                "goodCount": 817,
+                "decommissionCount": 5
+            },
+            {
+                "batchNo": "BPG231603",
+                "qaCount": 3,
+                "badCount": 7,
+                "goodCount": 938,
+                "decommissionCount": 5
+            },
+            {
+                "batchNo": "BPG231600",
+                "qaCount": 5,
+                "badCount": 7,
+                "goodCount": 686,
+                "decommissionCount": 4
+            },
+            {
+                "batchNo": "SPG230850",
+                "qaCount": 2,
+                "badCount": 6,
+                "goodCount": 253,
+                "decommissionCount": 10
+            },
+            {
+                "batchNo": "BPG231617",
+                "qaCount": 4,
+                "badCount": 9,
+                "goodCount": 888,
+                "decommissionCount": 5
+            },
+            {
+                "batchNo": "BPE231408",
+                "qaCount": 1,
+                "badCount": 6,
+                "goodCount": 126,
+                "decommissionCount": 6
+            },
+            {
+                "batchNo": "BPG232456",
+                "qaCount": 4,
+                "badCount": 4,
+                "goodCount": 516,
+                "decommissionCount": 4
+            }
+        ]
+    }
+]
